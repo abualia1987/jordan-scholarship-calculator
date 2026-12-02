@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+BackupSecurityEnabled,TRUE,تفعيل حماية النسخ الاحتياطية
+BackupEncryption,TRUE,تشفير النسخ الاحتياطية
+BackupEncryptionAlgorithm,AES-256,استخدام تشفير قوي للنسخ الاحتياطية
+BackupAccessRestricted,TRUE,تقييد الوصول إلى النسخ الاحتياطية
+BackupStorageSeparation,TRUE,فصل النسخ الاحتياطية عن خادم التطبيق
+BackupRetentionDays,30,مدة الاحتفاظ بالنسخ الاحتياطية
+BackupIntegrityVerification,TRUE,التحقق من سلامة النسخ الاحتياطية
+BackupRestoreTesting,TRUE,اختبار إمكانية استعادة النسخ الاحتياطية
+BackupNotification,TRUE,إشعار المسؤول بنتيجة النسخ الاحتياطي
+BackupSecretsInCSV,FALSE,منع تخزين مفاتيح التشفير وكلمات المرور داخل ملفات CSV

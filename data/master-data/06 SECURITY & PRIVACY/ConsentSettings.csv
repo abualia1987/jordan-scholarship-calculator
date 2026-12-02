@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+ConsentManagementEnabled,TRUE,إدارة موافقات المستخدمين
+PrivacyNoticeDisplay,TRUE,إظهار إشعار الخصوصية
+PrivacyNoticeAcceptanceRequired,FALSE,عدم اشتراط الموافقة على إشعار الخصوصية لاستخدام الحاسبة
+EssentialCookiesConsent,NOT_REQUIRED,ملفات الارتباط الضرورية لا تحتاج موافقة اختيارية
+OptionalAnalyticsConsent,REQUIRED_IF_NONESSENTIAL,طلب الموافقة قبل استخدام التحليلات غير الضرورية
+MarketingConsent,FALSE,عدم استخدام بيانات الطلبة لأغراض تسويقية
+ConsentWithdrawalEnabled,TRUE,إتاحة سحب الموافقات الاختيارية
+ConsentTimestampLogging,TRUE,تسجيل وقت الموافقات عند الحاجة
+ConsentVersionTracking,TRUE,تسجيل إصدار نص الموافقة
+ConsentProofStorage,MINIMAL,الاحتفاظ بأقل قدر لازم لإثبات الموافقة

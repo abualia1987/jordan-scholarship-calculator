@@ -1,0 +1,26 @@
+RelationshipID,SourceEntityType,SourceEntityID,RelationshipType,TargetEntityType,TargetEntityID,EffectiveFrom,EffectiveTo,IsActive,Notes
+REL-001,District,DIS-001,BelongsTo,Governorate,GOV-001,,,TRUE,قصبة عمان تتبع محافظة العاصمة
+REL-002,District,DIS-010,BelongsTo,Governorate,GOV-002,,,TRUE,قصبة السلط تتبع محافظة البلقاء
+REL-003,District,DIS-015,BelongsTo,Governorate,GOV-003,,,TRUE,قصبة الزرقاء تتبع محافظة الزرقاء
+REL-004,District,DIS-018,BelongsTo,Governorate,GOV-004,,,TRUE,قصبة مادبا تتبع محافظة مادبا
+REL-005,District,DIS-020,BelongsTo,Governorate,GOV-005,,,TRUE,قصبة إربد تتبع محافظة إربد
+REL-006,District,DIS-030,BelongsTo,Governorate,GOV-006,,,TRUE,قصبة المفرق تتبع محافظة المفرق
+REL-007,District,DIS-035,BelongsTo,Governorate,GOV-007,,,TRUE,قصبة جرش تتبع محافظة جرش
+REL-008,District,DIS-037,BelongsTo,Governorate,GOV-008,,,TRUE,قصبة عجلون تتبع محافظة عجلون
+REL-009,District,DIS-039,BelongsTo,Governorate,GOV-009,,,TRUE,قصبة الكرك تتبع محافظة الكرك
+REL-010,District,DIS-048,BelongsTo,Governorate,GOV-011,,,TRUE,قصبة الطفيلة تتبع محافظة الطفيلة
+REL-011,District,DIS-051,BelongsTo,Governorate,GOV-010,,,TRUE,قصبة معان تتبع محافظة معان
+REL-012,District,DIS-055,BelongsTo,Governorate,GOV-012,,,TRUE,قصبة العقبة تتبع محافظة العقبة
+REL-013,District,DIS-057,HonoraryFor,EducationCertificate,FOREIGN_TAWJIH,,,TRUE,اللواء الاعتباري للشهادات الثانوية غير الأردنية
+REL-014,Governorate,GOV-001,BelongsTo,Region,REG-001,,,TRUE,
+REL-015,Governorate,GOV-002,BelongsTo,Region,REG-001,,,TRUE,
+REL-016,Governorate,GOV-003,BelongsTo,Region,REG-001,,,TRUE,
+REL-017,Governorate,GOV-004,BelongsTo,Region,REG-001,,,TRUE,
+REL-018,Governorate,GOV-005,BelongsTo,Region,REG-002,,,TRUE,
+REL-019,Governorate,GOV-006,BelongsTo,Region,REG-002,,,TRUE,
+REL-020,Governorate,GOV-007,BelongsTo,Region,REG-002,,,TRUE,
+REL-021,Governorate,GOV-008,BelongsTo,Region,REG-002,,,TRUE,
+REL-022,Governorate,GOV-009,BelongsTo,Region,REG-003,,,TRUE,
+REL-023,Governorate,GOV-010,BelongsTo,Region,REG-003,,,TRUE,
+REL-024,Governorate,GOV-011,BelongsTo,Region,REG-003,,,TRUE,
+REL-025,Governorate,GOV-012,BelongsTo,Region,REG-003,,,TRUE

@@ -1,0 +1,21 @@
+SettingKey,Value,Description
+AnalyticsEnabled,TRUE,تفعيل نظام التحليلات
+TrackingMode,ANONYMOUS,تتبع إحصائي دون تحديد هوية الطالب
+TrackVisitors,TRUE,تتبع أعداد الزوار
+TrackSessions,TRUE,تتبع الجلسات
+TrackTrafficSources,TRUE,تتبع مصادر الزيارات
+TrackDevices,TRUE,تتبع الأجهزة والمتصفحات
+TrackPages,TRUE,تتبع الصفحات
+TrackCalculatorUsage,TRUE,تتبع استخدام الحاسبة
+TrackStudentChoices,TRUE,تتبع اختيارات الطلبة بصورة إحصائية
+TrackCompletionRate,TRUE,قياس نسبة إكمال الحاسبة
+TrackAbandonment,TRUE,قياس الانسحاب من الحاسبة
+StorePersonalNames,FALSE,عدم تخزين أسماء الطلبة
+StoreNationalNumbers,FALSE,عدم تخزين الأرقام الوطنية
+StoreIndividualGrades,FALSE,عدم تخزين المعدلات الفردية
+StoreExactStudentResults,FALSE,عدم ربط النتائج التقديرية بهوية الطالب
+UseBrowserFingerprinting,FALSE,منع البصمة الرقمية للأجهزة
+UseIPForIdentification,FALSE,عدم استخدام عنوان IP لتحديد هوية الزائر
+DashboardRefreshInterval,300,تحديث لوحة التحليلات كل 300 ثانية
+DefaultDateRange,30_DAYS,الفترة الافتراضية لعرض الإحصائيات
+Timezone,Asia/Amman,التوقيت المعتمد

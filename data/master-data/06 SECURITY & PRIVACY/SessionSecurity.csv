@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+SessionSecurityEnabled,TRUE,تفعيل حماية الجلسات
+AdminSessionTimeoutMinutes,30,انتهاء جلسة الإدارة بعد 30 دقيقة من عدم النشاط
+AdminAbsoluteSessionLifetimeHours,8,الحد الأقصى لعمر جلسة الإدارة
+SessionIDRegeneration,TRUE,تجديد معرف الجلسة بعد تسجيل الدخول
+SessionInvalidationOnLogout,TRUE,إبطال الجلسة عند تسجيل الخروج
+ConcurrentAdminSessions,2,الحد الأقصى للجلسات الإدارية المتزامنة
+SessionActivityMonitoring,TRUE,مراقبة نشاط الجلسات
+SessionCookieSecure,TRUE,استخدام ملفات ارتباط آمنة
+SessionCookieHttpOnly,TRUE,منع الوصول إلى ملفات الجلسات من JavaScript
+SessionCookieSameSite,STRICT,تقليل مخاطر الطلبات الخارجية

@@ -1,0 +1,12 @@
+SettingKey,Value,Description
+SiteStatus,ACTIVE,حالة الموقع
+MaintenanceMode,FALSE,وضع الصيانة
+DefaultLanguage,ar,اللغة الافتراضية
+SupportedLanguages,ar,اللغات المدعومة
+EnableSEO,TRUE,إعدادات محركات البحث
+MetaTitleAr,حاسبة المنح والقروض الداخلية 2026-2027 | لجنة كلية الهندسة,عنوان محركات البحث
+MetaDescriptionAr,احسب نقاطك التقديرية للمنح والقروض الداخلية للعام 2026-2027,وصف محركات البحث
+ContactEmail,,يضاف لاحقا
+ContactPhone,,يضاف لاحقا
+CopyrightYear,2026,سنة حقوق النشر
+Timezone,Asia/Amman,التوقيت المحلي

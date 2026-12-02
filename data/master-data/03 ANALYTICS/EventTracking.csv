@@ -1,0 +1,21 @@
+EventID,EventName,EventNameAr,Trigger,Category,Enabled,Description
+EVT-001,page_view,مشاهدة صفحة,عند فتح أي صفحة,Navigation,TRUE,تسجيل مشاهدة الصفحة
+EVT-002,session_start,بدء جلسة,عند بدء زيارة جديدة,Session,TRUE,تسجيل بداية الجلسة
+EVT-003,session_end,انتهاء جلسة,عند انتهاء الجلسة,Session,TRUE,تسجيل نهاية الجلسة
+EVT-004,calculator_view,فتح الحاسبة,عند الوصول إلى الحاسبة,Calculator,TRUE,تسجيل فتح الحاسبة
+EVT-005,calculator_start,بدء الحساب,عند إدخال أول إجابة,Calculator,TRUE,تسجيل بدء استخدام الحاسبة
+EVT-006,institution_selected,اختيار المؤسسة,عند اختيار الجامعة أو الكلية,StudentChoices,TRUE,تسجيل نوع المؤسسة المختارة
+EVT-007,student_status_selected,اختيار حالة الطالب,عند اختيار مستجد أو غير مستجد,StudentChoices,TRUE,تسجيل حالة الطالب
+EVT-008,specialty_selected,اختيار التخصص,عند اختيار فئة التخصص,StudentChoices,TRUE,تسجيل فئة التخصص
+EVT-009,grade_system_loaded,تحميل نظام العلامات,عند تحديد نظام العلامات تلقائيا,System,TRUE,تسجيل نظام العلامات المعتمد للمؤسسة
+EVT-010,siblings_answered,الإجابة عن سؤال الإخوة,عند الإجابة عن سؤال الإخوة,StudentChoices,TRUE,تسجيل الإجابة بصورة إحصائية
+EVT-011,national_aid_answered,الإجابة عن سؤال المعونة,عند الإجابة عن سؤال المعونة,StudentChoices,TRUE,تسجيل الإجابة بصورة إحصائية
+EVT-012,geographic_answered,الإجابة عن السؤال الجغرافي,عند استكمال السؤال الجغرافي,StudentChoices,TRUE,تسجيل فئة النقاط الجغرافية
+EVT-013,humanitarian_answered,الإجابة عن الحالات الإنسانية,عند الإجابة عن السؤال,StudentChoices,TRUE,تسجيل وجود إجابة دون تفاصيل شخصية
+EVT-014,calculator_completed,إكمال الحاسبة,عند ظهور النتيجة النهائية,Calculator,TRUE,تسجيل إكمال الحساب
+EVT-015,result_view,مشاهدة النتيجة,عند عرض النتيجة,Calculator,TRUE,تسجيل مشاهدة النتيجة
+EVT-016,result_download,تحميل النتيجة,عند تحميل صورة النتيجة,Calculator,TRUE,تسجيل تحميل النتيجة
+EVT-017,calculator_abandoned,الانسحاب من الحاسبة,عند انتهاء الجلسة قبل الإكمال,Calculator,TRUE,تسجيل عدم إكمال الحاسبة
+EVT-018,faq_opened,فتح سؤال شائع,عند فتح سؤال شائع,Engagement,TRUE,قياس التفاعل مع الأسئلة
+EVT-019,eligibility_section_opened,فتح شروط الأهلية,عند فتح قسم شروط الأهلية,Engagement,TRUE,قياس الاهتمام بشروط الأهلية
+EVT-020,social_link_clicked,النقر على رابط اجتماعي,عند الضغط على أحد الروابط,Engagement,TRUE,قياس التفاعل مع روابط اللجنة

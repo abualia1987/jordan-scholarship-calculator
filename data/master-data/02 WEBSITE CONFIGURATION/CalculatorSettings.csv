@@ -1,0 +1,16 @@
+SettingKey,Value,Description
+CalculatorEnabled,TRUE,تفعيل الحاسبة
+ShowScoreBreakdown,TRUE,عرض تفاصيل النقاط
+ShowScoreCategories,TRUE,عرض فئات النقاط
+ShowEligibilityAccordion,TRUE,عرض قسم شروط الأهلية
+EligibilityAccordionDefaultOpen,FALSE,الشروط مغلقة افتراضيا
+AllowRecalculation,TRUE,السماح بإعادة الحساب
+ShowDisclaimer,TRUE,عرض التنويه القانوني
+EnablePrintResult,TRUE,السماح بطباعة النتيجة
+EnableDownloadResultImage,TRUE,تنزيل النتيجة كصورة
+EnableShareResult,TRUE,مشاركة النتيجة
+ShowCommitteeBrandingOnResult,TRUE,إظهار هوية اللجنة على النتيجة
+ShowHumanitarianNotice,TRUE,عرض تنويه الحالة الإنسانية
+MaximumBaseScore,1000,المجموع الأساسي
+HumanitarianBonusScore,100,النقاط الإنسانية الإضافية
+MaximumPossibleScore,1100,الحد النظري بعد الإضافة الإنسانية

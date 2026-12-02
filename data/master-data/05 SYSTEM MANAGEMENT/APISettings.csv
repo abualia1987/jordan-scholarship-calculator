@@ -1,0 +1,13 @@
+SettingKey,Value,Description
+APIEnabled,TRUE,تفعيل واجهات API الداخلية
+APIBasePath,/api,المسار الأساسي
+APIVersion,v1,الإصدار الأول
+APIAuthenticationRequired,TRUE,اشتراط المصادقة للواجهات المحمية
+APIRateLimiting,TRUE,تحديد عدد الطلبات
+DefaultRateLimit,100,الحد الافتراضي للطلبات
+RateLimitWindowSeconds,60,الفترة الزمنية للحد
+APIRequestLogging,TRUE,تسجيل بيانات الطلبات دون أسرار
+APIResponseCaching,TRUE,تخزين الاستجابات المناسبة مؤقتا
+APIDocumentationEnabled,TRUE,توثيق الواجهات
+PublicAPIEnabled,FALSE,تعطيل الواجهات العامة غير الضرورية
+AdminAPIAuthentication,TRUE,حماية واجهات الإدارة

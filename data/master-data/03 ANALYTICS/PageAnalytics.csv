@@ -1,0 +1,11 @@
+MetricKey,MetricNameAr,Description,Aggregation,Enabled
+MOST_VISITED_PAGES,الصفحات الأكثر زيارة,ترتيب الصفحات حسب عدد المشاهدات,RANKING,TRUE
+PAGE_VIEWS,مشاهدات الصفحات,عدد مرات فتح كل صفحة,COUNT,TRUE
+UNIQUE_PAGE_VIEWS,المشاهدات الفريدة,عدد الجلسات التي شاهدت الصفحة,COUNT_DISTINCT,TRUE
+ENTRY_PAGES,صفحات الدخول,الصفحات التي بدأت منها الزيارات,COUNT,TRUE
+EXIT_PAGES,صفحات الخروج,الصفحات التي انتهت عندها الزيارات,COUNT,TRUE
+AVERAGE_PAGE_TIME,متوسط وقت الصفحة,متوسط الوقت المقضي في الصفحة,AVERAGE,TRUE
+PAGE_ENGAGEMENT,التفاعل مع الصفحات,معدل التفاعل مع كل صفحة,PERCENTAGE,TRUE
+HOME_PAGE_VIEWS,مشاهدات الرئيسية,عدد مشاهدات الصفحة الرئيسية,COUNT,TRUE
+CALCULATOR_PAGE_VIEWS,مشاهدات الحاسبة,عدد مشاهدات صفحة الحاسبة,COUNT,TRUE
+FAQ_PAGE_VIEWS,مشاهدات الأسئلة الشائعة,عدد مشاهدات قسم الأسئلة الشائعة,COUNT,TRUE

@@ -1,0 +1,15 @@
+SettingKey,Value,Description
+ApplicationName,Internal Scholarships and Loans Points Calculator,اسم التطبيق
+ApplicationVersion,1.0.0,إصدار التطبيق
+ApplicationFramework,NEXTJS,إطار العمل المقترح
+ApplicationArchitecture,MODULAR,بنية برمجية مقسمة إلى وحدات
+ServerRendering,TRUE,دعم العرض من الخادم
+ResponsiveDesign,TRUE,دعم الشاشات المختلفة
+ProgressiveEnhancement,TRUE,تحسين تجربة الاستخدام
+EnableCalculator,TRUE,تفعيل الحاسبة
+EnableAdminPanel,TRUE,تفعيل لوحة الإدارة
+EnableAnalytics,TRUE,تفعيل التحليلات
+EnableContentManagement,TRUE,تفعيل إدارة المحتوى
+DefaultPageSize,20,عدد العناصر الافتراضي في الصفحات الإدارية
+MaximumUploadSizeMB,10,أقصى حجم للملف المرفوع
+SupportedImageFormats,PNG|JPG|WEBP|SVG,صيغ الصور المدعومة وفق ضوابط الأمان

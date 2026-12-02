@@ -1,0 +1,24 @@
+PermissionID,PermissionKey,PermissionNameAr,Module,Description
+PER-001,VIEW_DASHBOARD,عرض لوحة الإدارة,Dashboard,عرض الصفحة الرئيسية للإدارة
+PER-002,MANAGE_USERS,إدارة المستخدمين,Users,إنشاء وتعديل وإيقاف الحسابات
+PER-003,MANAGE_ROLES,إدارة الأدوار,Permissions,إنشاء وتعديل الأدوار
+PER-004,MANAGE_PERMISSIONS,إدارة الصلاحيات,Permissions,تحديد صلاحيات المستخدمين
+PER-005,VIEW_CONTENT,عرض المحتوى,Content,عرض محتوى الموقع
+PER-006,EDIT_CONTENT,تعديل المحتوى,Content,تعديل النصوص والصفحات
+PER-007,PUBLISH_CONTENT,نشر المحتوى,Content,نشر التعديلات المعتمدة
+PER-008,MANAGE_BRANDING,إدارة الهوية البصرية,Branding,تعديل الشعارات والألوان والخطوط
+PER-009,MANAGE_SOCIAL_LINKS,إدارة الروابط,Links,إدارة روابط التواصل الاجتماعي
+PER-010,MANAGE_INSTITUTIONS,إدارة المؤسسات,Database,إضافة وتعديل المؤسسات
+PER-011,MANAGE_GEOGRAPHIC_DATA,إدارة البيانات الجغرافية,Database,إدارة المحافظات والألوية والأقاليم
+PER-012,MANAGE_SCORING_RULES,إدارة قواعد النقاط,Scoring,تعديل معادلات وقواعد النقاط
+PER-013,VIEW_ANALYTICS,عرض التحليلات,Analytics,عرض إحصائيات الموقع
+PER-014,EXPORT_ANALYTICS,تصدير التقارير,Analytics,تصدير التقارير الإحصائية
+PER-015,VIEW_ACTIVITY_LOGS,عرض سجل الأنشطة,Logs,عرض أنشطة المستخدمين الإداريين
+PER-016,MANAGE_BACKUPS,إدارة النسخ الاحتياطية,Backups,إنشاء واستعادة النسخ الاحتياطية
+PER-017,MANAGE_SYSTEM_SETTINGS,إدارة إعدادات النظام,System,تعديل إعدادات النظام
+PER-018,MANAGE_SECURITY,إدارة الأمان,Security,إدارة إعدادات الحماية
+PER-019,MANAGE_NOTIFICATIONS,إدارة الإشعارات,Notifications,إدارة إشعارات الإدارة
+PER-020,APPROVE_CHANGES,اعتماد التعديلات,Approvals,الموافقة على التعديلات
+PER-021,REJECT_CHANGES,رفض التعديلات,Approvals,رفض التعديلات وإعادتها للمحرر
+PER-022,VIEW_CHANGE_HISTORY,عرض سجل التعديلات,History,عرض تاريخ التعديلات
+PER-023,RESTORE_PREVIOUS_VERSION,استعادة إصدار سابق,History,استعادة نسخة سابقة من المحتوى

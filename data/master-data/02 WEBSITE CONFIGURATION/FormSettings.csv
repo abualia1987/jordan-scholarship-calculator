@@ -1,0 +1,14 @@
+FieldID,FieldKey,LabelAr,InputType,IsRequired,IsActive,DisplayOrder,VisibilityRule,DataSource,Notes
+FLD-001,student_status,هل أنت طالب مستجد؟,Radio,TRUE,TRUE,1,ALWAYS,,مستجد أو غير مستجد
+FLD-002,institution_type,نوع المؤسسة التعليمية,Radio,TRUE,TRUE,2,ALWAYS,InstitutionTypes,جامعة حكومية أو كلية حكومية
+FLD-003,institution_id,المؤسسة التعليمية,Select,TRUE,TRUE,3,ALWAYS,Institutions,تتغير حسب نوع المؤسسة
+FLD-004,campus_id,الفرع أو الحرم الجامعي,Select,CONDITIONAL,TRUE,4,IF_INSTITUTION_HAS_MULTIPLE_CAMPUSES,Campuses,يظهر عند تعدد الفروع
+FLD-005,certificate_country,هل شهادة الثانوية أردنية؟,Radio,TRUE,TRUE,5,ALWAYS,,غير الأردنية تعين DIS-057 تلقائيا
+FLD-006,school_district_id,لواء المدرسة الثانوية حسب شهادة الثانوية,Select,CONDITIONAL,TRUE,6,IF_CERTIFICATE_IS_JORDANIAN,Districts,اختيار لواء المدرسة وليس السكن
+FLD-007,specialty_category,نوع التخصص,Radio,CONDITIONAL,TRUE,7,IF_UNIVERSITY_AND_NOT_NEW_STUDENT,SpecialtyCategories,طب بشري أو طب أسنان أو تخصص آخر
+FLD-008,academic_average,المعدل الأكاديمي,Number,TRUE,TRUE,8,ALWAYS,,يتحدد نوع المعدل وفق حالة الطالب والمؤسسة
+FLD-009,siblings_studying,هل لديك إخوة يدرسون على مقاعد الدراسة؟,Radio,TRUE,TRUE,9,ALWAYS,,نعم أو لا
+FLD-010,eligible_siblings_count,عدد الإخوة المستفيدين,Number,CONDITIONAL,TRUE,10,IF_SIBLINGS_STUDYING_YES,,الحد الأقصى أخوان
+FLD-011,national_aid,هل تستفيد من المعونة الوطنية أو الدعم التكميلي؟,Radio,TRUE,TRUE,11,ALWAYS,,نعم أو لا
+FLD-012,humanitarian_case,هل تنطبق عليك إحدى الحالات الإنسانية؟,Select,FALSE,TRUE,12,ALWAYS,HumanitarianCases,اختيار حالة واحدة
+FLD-013,humanitarian_confirmation,إقرار بخصوص الحالة الإنسانية,Checkbox,CONDITIONAL,TRUE,13,IF_HUMANITARIAN_CASE_SELECTED,,إقرار بأن الإضافة تقديرية وليست اعتمادا رسميا

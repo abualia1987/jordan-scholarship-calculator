@@ -1,0 +1,15 @@
+SettingKey,Value,Description
+SystemName,Jordan Scholarships Calculator,اسم النظام
+SystemVersion,1.0.0,الإصدار الأولي
+SystemStatus,ACTIVE,حالة النظام
+DefaultLanguage,ar,اللغة الافتراضية
+DefaultDirection,RTL,اتجاه الواجهة
+DefaultTimezone,Asia/Amman,التوقيت المعتمد
+ApplicationYear,2026-2027,العام الدراسي المستهدف
+MaintenanceMode,FALSE,وضع الصيانة
+DebugMode,FALSE,تعطيل وضع التصحيح في الإنتاج
+ProductionMode,TRUE,تشغيل بيئة الإنتاج
+EnableSystemLogs,TRUE,تفعيل سجلات النظام
+EnableErrorTracking,TRUE,تتبع الأخطاء
+EnablePerformanceMonitoring,TRUE,مراقبة الأداء
+SystemHealthCheckEnabled,TRUE,فحص سلامة النظام

@@ -1,0 +1,9 @@
+ErrorKey,ErrorNameAr,Severity,UserMessage,LogEnabled,NotifyAdmin,Enabled
+ERR-001,DATABASE_CONNECTION,خطأ اتصال قاعدة البيانات,CRITICAL,تعذر الاتصال بالخدمة حاليا,TRUE,TRUE,TRUE
+ERR-002,API_FAILURE,فشل طلب API,HIGH,حدث خطأ أثناء تنفيذ الطلب,TRUE,TRUE,TRUE
+ERR-003,FILE_UPLOAD,فشل رفع ملف,MEDIUM,تعذر رفع الملف، يرجى المحاولة مجددا,TRUE,FALSE,TRUE
+ERR-004,AUTHENTICATION,خطأ المصادقة,HIGH,تعذر التحقق من بيانات الدخول,TRUE,TRUE,TRUE
+ERR-005,CALCULATOR_ERROR,خطأ في الحاسبة,HIGH,تعذر إكمال العملية، يرجى المحاولة مجددا,TRUE,TRUE,TRUE
+ERR-006,SERVER_ERROR,خطأ داخلي في الخادم,CRITICAL,حدث خطأ غير متوقع، يرجى المحاولة لاحقا,TRUE,TRUE,TRUE
+ERR-007,SCHEDULED_TASK,فشل مهمة مجدولة,HIGH,فشلت إحدى المهام المجدولة,TRUE,TRUE,TRUE
+ERR-008,VALIDATION_ERROR,خطأ في التحقق من البيانات,LOW,يرجى مراجعة البيانات المدخلة,TRUE,FALSE,TRUE

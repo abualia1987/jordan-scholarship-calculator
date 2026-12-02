@@ -1,0 +1,32 @@
+{
+  "name": "jordan-scholarship-calculator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "حاسبة نقاط المنح والقروض الداخلية 2026-2027",
+  "type": "module",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "audit:data": "tsx tools/audit-master-data.ts",
+    "seed:sql": "tsx tools/generate-seed-sql.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "prisma migrate deploy",
+    "db:generate": "prisma generate",
+    "typecheck:full": "tsc -p tsconfig.full.json --noEmit",
+    "schema:gen": "tsx tools/sql-to-prisma.ts",
+    "schema:check": "tsx tools/sql-to-prisma.ts --check",
+    "audit:report": "tsx tools/generate-audit-report.ts",
+    "admin:create": "tsx tools/create-first-admin.ts",
+    "admin:recover": "tsx tools/recover-admin.ts",
+    "db:setup": "bash scripts/db-setup.sh"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "tsx": "^4",
+    "typescript": "^5.6 || ^6",
+    "@types/node": "^22"
+  },
+  "_note": "Next.js, React, Tailwind, Prisma, argon2 and the font package are installed by .devcontainer/setup.sh in Codespaces (the offline build sandbox could not install them). Until then only the pure-TypeScript parts are verified."
+}

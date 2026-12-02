@@ -1,0 +1,15 @@
+SettingKey,Value,Description
+SiteNameAr,حاسبة نقاط المنح والقروض الداخلية,الاسم العربي للموقع
+SiteNameEn,Internal Scholarships and Loans Points Calculator,الاسم الإنجليزي
+OrganizationNameAr,لجنة كلية الهندسة والتجمع الشبابي تشارك,الجهات المعدة للموقع
+OrganizationNameEn,Faculty of Engineering Committee and Tasharak Youth Gathering,الجهات المعدة بالإنجليزية
+SiteLogoPath,,يُحدد من لوحة الإدارة
+FaviconPath,,يُحدد من لوحة الإدارة
+SiteDescriptionAr,حاسبة تقديرية لمساعدة الطلبة على احتساب نقاطهم للمنح والقروض الداخلية للعام 2026-2027,وصف الموقع
+SiteDescriptionEn,An estimation tool to help students calculate their expected points for internal scholarships and loans for 2026-2027,وصف الموقع
+ApplicationYear,2026-2027,العام المستهدف
+DefaultLanguage,ar,اللغة الافتراضية
+TextDirection,RTL,اتجاه النص
+WebsiteURL,,يضاف بعد نشر الموقع
+ContactEmail,,يضاف لاحقا من لوحة الإدارة
+ContactPhone,,اختياري ويترك فارغا

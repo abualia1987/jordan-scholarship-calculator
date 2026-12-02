@@ -1,0 +1,12 @@
+MetricKey,MetricNameAr,Description,Aggregation,Enabled
+CALCULATOR_OPENED,مرات فتح الحاسبة,عدد مرات فتح الحاسبة,COUNT,TRUE
+CALCULATOR_STARTED,مرات بدء الحساب,عدد مرات بدء إدخال البيانات,COUNT,TRUE
+CALCULATOR_COMPLETED,الحسابات المكتملة,عدد العمليات التي وصلت إلى النتيجة النهائية,COUNT,TRUE
+CALCULATOR_ABANDONED,الحسابات غير المكتملة,عدد العمليات التي لم تصل إلى النتيجة النهائية,COUNT,TRUE
+COMPLETION_RATE,نسبة إكمال الحاسبة,نسبة الحسابات المكتملة من الحسابات التي بدأت,PERCENTAGE,TRUE
+ABANDONMENT_RATE,نسبة الانسحاب,نسبة الحسابات غير المكتملة من الحسابات التي بدأت,PERCENTAGE,TRUE
+AVERAGE_COMPLETION_TIME,متوسط وقت الإكمال,متوسط الوقت اللازم لإكمال الحاسبة,AVERAGE,TRUE
+RESULTS_VIEWED,النتائج المعروضة,عدد النتائج التي ظهرت للطلبة,COUNT,TRUE
+RESULTS_DOWNLOADED,النتائج المحملة,عدد مرات تحميل صور النتائج,COUNT,TRUE
+HUMANITARIAN_SELECTIONS,اختيارات الحالات الإنسانية,عدد مرات اختيار حالة إنسانية دون حفظ تفاصيلها الشخصية,COUNT,TRUE
+FAQ_INTERACTION,التفاعل مع الأسئلة الشائعة,عدد مرات فتح الأسئلة الشائعة أثناء الاستخدام,COUNT,TRUE

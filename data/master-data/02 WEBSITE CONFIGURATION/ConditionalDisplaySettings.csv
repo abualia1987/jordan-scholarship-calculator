@@ -1,0 +1,13 @@
+RuleID,RuleKey,TriggerField,Condition,TargetField,Action,IsActive,Priority,Notes
+CDR-001,SHOW_CAMPUS_IF_MULTIPLE,institution_id,MULTIPLE_CAMPUSES,campus_id,SHOW,TRUE,1,إظهار الفرع عند تعدد الفروع
+CDR-002,HIDE_DISTRICT_FOR_FOREIGN_CERT,certificate_country,NON_JORDANIAN,school_district_id,HIDE,TRUE,2,
+CDR-003,ASSIGN_FOREIGN_DISTRICT,certificate_country,NON_JORDANIAN,school_district_id,AUTO_ASSIGN:DIS-057,TRUE,3,
+CDR-004,SHOW_SPECIALTY_FOR_UNI_NONNEW,student_status,NON_NEW_AND_UNIVERSITY,specialty_category,SHOW,TRUE,4,يظهر لغير المستجد في الجامعة فقط
+CDR-005,HIDE_SPECIALTY_OTHERWISE,student_status,NEW_OR_COLLEGE,specialty_category,HIDE,TRUE,5,
+CDR-006,SHOW_SIBLINGS_COUNT,siblings_studying,YES,eligible_siblings_count,SHOW,TRUE,6,
+CDR-007,HIDE_SIBLINGS_COUNT,siblings_studying,NO,eligible_siblings_count,HIDE_AND_SET_ZERO,TRUE,7,
+CDR-008,SHOW_HUMANITARIAN_CONFIRMATION,humanitarian_case,SELECTED,humanitarian_confirmation,SHOW,TRUE,8,
+CDR-009,ACADEMIC_LABEL_FOR_NEW,student_status,NEW,academic_average,LABEL:معدل الثانوية العامة,TRUE,9,
+CDR-010,ACADEMIC_LABEL_FOR_UNI_MED,specialty_category,MEDICINE_OR_DENTISTRY,academic_average,LABEL:المعدل السنوي,TRUE,10,
+CDR-011,ACADEMIC_LABEL_FOR_UNI_OTHER,specialty_category,OTHER_SPECIALTY,academic_average,LABEL:المعدل التراكمي,TRUE,11,
+CDR-012,ACADEMIC_LABEL_FOR_COLLEGE,institution_type,COLLEGE_AND_NON_NEW,academic_average,LABEL:المعدل التراكمي,TRUE,12,

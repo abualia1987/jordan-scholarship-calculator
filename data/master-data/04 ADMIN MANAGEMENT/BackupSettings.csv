@@ -1,0 +1,16 @@
+SettingKey,Value,Description
+BackupEnabled,TRUE,تفعيل النسخ الاحتياطي
+AutomaticBackupEnabled,TRUE,تفعيل النسخ الاحتياطي التلقائي
+BackupFrequency,DAILY,تكرار النسخ الاحتياطي يوميا
+BackupTime,03:00,وقت النسخ الاحتياطي
+BackupTimezone,Asia/Amman,التوقيت المعتمد
+BackupDatabase,TRUE,نسخ قاعدة البيانات احتياطيا
+BackupWebsiteSettings,TRUE,نسخ إعدادات الموقع
+BackupContent,TRUE,نسخ محتوى الموقع
+BackupAdminConfiguration,TRUE,نسخ إعدادات الإدارة
+BackupEncryptionEnabled,TRUE,تشفير النسخ الاحتياطية
+BackupRetentionCount,30,الاحتفاظ بآخر 30 نسخة
+BackupStorageLocation,SECURE_REMOTE_STORAGE,مكان تخزين آمن وخارج خادم الموقع
+BackupNotificationEnabled,TRUE,إرسال إشعار عند اكتمال النسخ
+RestoreRequiresSuperAdmin,TRUE,اشتراط صلاحية مدير النظام للاستعادة
+RestoreRequiresConfirmation,TRUE,اشتراط تأكيد الاستعادة

@@ -1,0 +1,9 @@
+SettingKey,Value,Description
+MaintenanceMode,FALSE,تفعيل وضع الصيانة
+MaintenanceMessageAr,الموقع تحت الصيانة حاليا، يرجى المحاولة لاحقا,رسالة الصيانة
+MaintenanceMessageEn,The website is currently under maintenance,رسالة الصيانة الإنجليزية
+AllowAdminAccessDuringMaintenance,TRUE,السماح للإدارة بالدخول أثناء الصيانة
+MaintenancePageEnabled,TRUE,عرض صفحة مخصصة للصيانة
+MaintenanceNotificationEnabled,TRUE,إشعار الإدارة عند تفعيل الصيانة
+ScheduledMaintenanceEnabled,TRUE,السماح بجدولة الصيانة
+MaintenanceAccessControl,ADMIN_ONLY,تقييد الوصول أثناء الصيانة

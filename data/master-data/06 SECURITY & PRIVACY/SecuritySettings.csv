@@ -1,0 +1,13 @@
+SettingKey,Value,Description
+SecurityEnabled,TRUE,تفعيل إعدادات الحماية العامة
+HTTPSRequired,TRUE,فرض الاتصال الآمن HTTPS
+SecureCookies,TRUE,استخدام ملفات تعريف ارتباط آمنة
+HttpOnlyCookies,TRUE,منع الوصول إلى ملفات الجلسات عبر JavaScript
+SameSiteCookies,STRICT,تقليل مخاطر الطلبات المزورة
+CSRFProtection,TRUE,الحماية من تزوير الطلبات
+XSSProtection,TRUE,الحماية من البرمجيات النصية الضارة
+SQLInjectionProtection,TRUE,استخدام الاستعلامات الآمنة والمعاملات المجهزة
+InputValidation,TRUE,التحقق من جميع المدخلات
+OutputEncoding,TRUE,ترميز المخرجات لمنع الحقن
+SecurityErrorMessages,GENERIC,عدم كشف تفاصيل النظام في رسائل الأخطاء
+ProductionDebugMode,FALSE,تعطيل وضع التصحيح في بيئة الإنتاج

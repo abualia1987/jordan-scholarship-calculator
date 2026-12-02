@@ -1,0 +1,9 @@
+ServiceID,ServiceName,ServicePurpose,DataShared,Required,Enabled,PrivacyReview
+TP-001,Hosting Provider,استضافة الموقع,Technical Data,TRUE,TRUE,REQUIRED
+TP-002,Database Provider,استضافة قاعدة البيانات,Application Data,TRUE,TRUE,REQUIRED
+TP-003,Email Provider,إرسال رسائل الإدارة,Admin Email,OPTIONAL,FALSE,REQUIRED
+TP-004,Analytics Provider,تحليلات استخدام الموقع,Anonymous Aggregated Events,OPTIONAL,FALSE,REQUIRED
+TP-005,Error Monitoring Provider,مراقبة أخطاء النظام,Technical Error Data,OPTIONAL,FALSE,REQUIRED
+TP-006,Security Provider,الحماية الأمنية,Security Metadata,OPTIONAL,FALSE,REQUIRED
+TP-007,External Fonts Provider,تحميل الخطوط,Technical Request Data,OPTIONAL,FALSE,REQUIRED
+TP-008,External CAPTCHA Provider,الحماية من الطلبات الآلية,Verification Data,OPTIONAL,FALSE,REQUIRED

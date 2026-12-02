@@ -1,0 +1,12 @@
+DataCategory,RetentionPeriod,StorageMethod,DeletionMethod,Description
+VisitorAnalytics,90_DAYS,AGGREGATED,AUTOMATED,الاحتفاظ ببيانات التحليلات المجمعة لمدة 90 يوما
+SessionAnalytics,90_DAYS,ANONYMIZED,AUTOMATED,الاحتفاظ ببيانات الجلسات المنزوعة الهوية
+TrafficAnalytics,180_DAYS,AGGREGATED,AUTOMATED,الاحتفاظ بإحصائيات مصادر الزيارات
+CalculatorEvents,180_DAYS,ANONYMIZED,AUTOMATED,الاحتفاظ بأحداث استخدام الحاسبة دون هوية الطالب
+AdminActivityLogs,365_DAYS,RESTRICTED,CONTROLLED,الاحتفاظ بسجلات النشاط الإداري لمدة سنة
+SecurityLogs,180_DAYS,RESTRICTED,CONTROLLED,الاحتفاظ بسجلات الأحداث الأمنية
+ConsentRecords,AS_REQUIRED,RESTRICTED,CONTROLLED,الاحتفاظ بإثباتات الموافقة حسب الحاجة
+TemporaryFiles,24_HOURS,TEMPORARY,AUTOMATED,حذف الملفات المؤقتة خلال 24 ساعة
+ExpiredSessions,IMMEDIATE,SYSTEM,AUTOMATED,حذف الجلسات المنتهية
+BackupFiles,30_DAYS,ENCRYPTED,AUTOMATED,الاحتفاظ بالنسخ الاحتياطية لمدة 30 يوما
+PersonalStudentData,NONE,NONE,NONE,عدم تخزين بيانات شخصية للطلبة

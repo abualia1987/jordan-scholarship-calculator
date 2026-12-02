@@ -1,0 +1,2 @@
+RuleID,RuleCode,RuleNameAr,RuleNameEn,PointsPerSibling,MaximumSiblings,MaximumPoints,EligibleInstitutions,EnrollmentRequirement,IsActive,Notes
+SIB-001,SIBLING_POINTS,نقاط الإخوة,Sibling Points,100,2,200,GovernmentAndPrivateUniversitiesAndCollegesInsideAndOutsideJordan,CurrentlyEnrolled,TRUE,يُحتسب الأخ إذا كان يدرس على مقاعد الدراسة في أي جامعة أو كلية حكومية أو خاصة داخل الأردن أو خارجه

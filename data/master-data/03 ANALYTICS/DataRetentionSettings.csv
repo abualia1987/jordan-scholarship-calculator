@@ -1,0 +1,16 @@
+SettingKey,Value,Description
+AnalyticsDataRetentionDays,365,الاحتفاظ ببيانات التحليلات لمدة سنة
+RawEventRetentionDays,365,الاحتفاظ بالأحداث التفصيلية لمدة 365 يوما
+AggregatedDataRetentionDays,365,الاحتفاظ بالإحصائيات المجمعة لمدة 365 يوما
+VisitorIdentifierType,RANDOM_ANONYMOUS_ID,استخدام معرف عشوائي مجهول عند الحاجة
+VisitorIdentifierRotationDays,30,تغيير المعرف الإحصائي دوريا
+StorePersonalInformation,FALSE,عدم تخزين المعلومات الشخصية
+StoreNationalNumbers,FALSE,عدم تخزين الأرقام الوطنية
+StoreStudentNames,FALSE,عدم تخزين أسماء الطلبة
+StoreIndividualGrades,FALSE,عدم تخزين المعدلات الفردية
+StoreHumanitarianDetails,FALSE,عدم تخزين تفاصيل الحالات الإنسانية
+StoreExactResults,FALSE,عدم تخزين النتائج الفردية المرتبطة بمعرف الزائر
+AllowAnalyticsExport,TRUE,السماح بتصدير التقارير الإحصائية
+RestrictAnalyticsAccess,TRUE,قصر الوصول إلى التحليلات على المستخدمين المخولين
+DeleteExpiredData,TRUE,حذف البيانات التي انتهت مدة الاحتفاظ بها
+MinimumAggregationGroupSize,10,عدم إظهار الفئات الإحصائية التي يقل عدد أفرادها عن 10

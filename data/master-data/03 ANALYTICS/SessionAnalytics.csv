@@ -1,0 +1,9 @@
+MetricKey,MetricNameAr,Description,Aggregation,Enabled
+TOTAL_SESSIONS,إجمالي الجلسات,عدد جلسات الاستخدام,COUNT,TRUE
+AVERAGE_SESSION_DURATION,متوسط مدة الجلسة,متوسط الوقت الذي يقضيه الزائر في الجلسة,AVERAGE,TRUE
+BOUNCED_SESSIONS,جلسات المغادرة السريعة,جلسات انتهت دون تفاعل إضافي وفق تعريف الارتداد المعتمد,COUNT,TRUE
+ENGAGED_SESSIONS,الجلسات المتفاعلة,الجلسات التي تضمنت تفاعلا فعليا,COUNT,TRUE
+SESSIONS_PER_VISITOR,الجلسات لكل زائر,متوسط عدد الجلسات لكل زائر,AVERAGE,TRUE
+CALCULATOR_SESSIONS,جلسات الحاسبة,الجلسات التي تم خلالها فتح الحاسبة,COUNT,TRUE
+COMPLETED_SESSIONS,الجلسات المكتملة,الجلسات التي تم فيها إكمال الحاسبة,COUNT,TRUE
+ABANDONED_SESSIONS,الجلسات غير المكتملة,الجلسات التي غادر فيها المستخدم قبل إكمال الحاسبة,COUNT,TRUE

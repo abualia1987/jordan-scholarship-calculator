@@ -1,0 +1,12 @@
+SettingKey,Value,Description
+IncidentResponseEnabled,TRUE,اعتماد خطة للاستجابة للحوادث الأمنية
+IncidentReportingEnabled,TRUE,إتاحة الإبلاغ عن الحوادث الأمنية
+CriticalIncidentNotification,TRUE,إشعار المسؤول بالحوادث الحرجة
+IncidentClassification,LOW|MEDIUM|HIGH|CRITICAL,تصنيف مستوى خطورة الحوادث
+IncidentLogging,TRUE,توثيق الحوادث والإجراءات المتخذة
+IncidentInvestigation,TRUE,التحقيق في الحوادث الأمنية
+CompromisedAccountLocking,TRUE,إيقاف الحسابات الإدارية المخترقة
+SessionRevocationOnIncident,TRUE,إبطال الجلسات عند الاشتباه بالاختراق
+BackupRecoveryProcedure,TRUE,توفير إجراء لاستعادة النظام
+IncidentReview,TRUE,مراجعة الحوادث بعد معالجتها
+DataBreachAssessment,TRUE,تقييم أثر أي تسريب محتمل للبيانات

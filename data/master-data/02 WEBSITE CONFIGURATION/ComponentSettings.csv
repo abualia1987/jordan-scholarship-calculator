@@ -1,0 +1,13 @@
+ComponentID,ComponentKey,ComponentNameAr,IsVisible,DisplayOrder,Notes
+CMP-001,HEADER,رأس الموقع,TRUE,1,يتضمن اسم الموقع وهوية الجهات المعدة
+CMP-002,BRAND_LOGOS,شعارات الجهات المعدة والمتعاونة,TRUE,2,عرض شعار لجنة كلية الهندسة وشعار تشارك بجانب بعضهما
+CMP-003,PAGE_TITLE,عنوان الصفحة,TRUE,3,عنوان الحاسبة
+CMP-004,CALCULATOR_FORM,نموذج الحاسبة,TRUE,4,
+CMP-005,RESULT_PANEL,لوحة النتيجة,TRUE,5,
+CMP-006,SCORE_BREAKDOWN,تفاصيل النقاط,TRUE,6,
+CMP-007,ELIGIBILITY_SECTION,شروط الأهلية,TRUE,7,قسم قابل للفتح والإغلاق
+CMP-008,FAQ,الأسئلة الشائعة,TRUE,8,
+CMP-009,FOOTER,تذييل الموقع,TRUE,9,
+CMP-010,SOCIAL_LINKS,روابط التواصل الاجتماعي,TRUE,10,
+CMP-011,DISCLAIMER,التنويه القانوني,TRUE,11,
+CMP-012,RESULT_WATERMARK,العلامة المائية على النتيجة,TRUE,12,

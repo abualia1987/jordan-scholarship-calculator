@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+RateLimitingEnabled,TRUE,تفعيل تحديد معدل الطلبات
+PublicRequestsPerMinute,100,الحد الأقصى للطلبات العامة لكل عنوان IP خلال الدقيقة
+CalculatorRequestsPerMinute,20,الحد الأقصى لطلبات الحاسبة خلال الدقيقة
+AdminLoginRequestsPerMinute,5,الحد الأقصى لمحاولات تسجيل الدخول خلال الدقيقة
+PasswordResetRequestsPerHour,3,الحد الأقصى لطلبات استعادة كلمة المرور خلال الساعة
+AdminAPICallsPerMinute,60,الحد الأقصى لطلبات واجهة الإدارة خلال الدقيقة
+TemporaryBlockEnabled,TRUE,إيقاف الطلبات المفرطة مؤقتا
+SuspiciousRequestLogging,TRUE,تسجيل الطلبات المشبوهة
+RateLimitResponseCode,429,رمز الاستجابة عند تجاوز الحد
+DistributedRateLimiting,TRUE,دعم تحديد المعدل عبر جميع خوادم التطبيق

@@ -1,0 +1,34 @@
+CampusID,CampusCode,CampusNameAr,CampusNameEn,InstitutionID,GovernorateID,DistrictID,CampusType,IsMainCampus,IsActive,Notes
+CAMP-001,UJ_MAIN,الحرم الرئيسي للجامعة الأردنية,University of Jordan Main Campus,INST-001,GOV-001,DIS-004,MainCampus,TRUE,TRUE,الحرم الرئيسي في الجبيهة ويتبع إدارياً للواء الجامعة (قرار A-03)
+CAMP-002,GJU_ARCHITECTURE_AMMAN,كلية هندسة العمارة والبيئة المبنية في جبل عمّان,School of Architecture and Built Environment - Jabal Amman,INST-010,GOV-001,DIS-001,Branch,FALSE,TRUE,تابعة للجامعة الألمانية الأردنية ونظامها من 100
+CAMP-003,UJ_AQABA,فرع الجامعة الأردنية في العقبة,University of Jordan Aqaba Branch,INST-001,GOV-012,DIS-055,Branch,FALSE,TRUE,فرع الجامعة الأردنية في العقبة ونظام العلامات من 4
+CAMP-004,YU_MAIN,الحرم الرئيسي لجامعة اليرموك,Yarmouk University Main Campus,INST-002,GOV-005,DIS-020,MainCampus,TRUE,TRUE,
+CAMP-005,MU_MAIN,الحرم الرئيسي لجامعة مؤتة,Muta University Main Campus,INST-003,GOV-009,DIS-040,MainCampus,TRUE,TRUE,
+CAMP-006,JUST_MAIN,الحرم الرئيسي لجامعة العلوم والتكنولوجيا الأردنية,JUST Main Campus,INST-004,GOV-005,DIS-021,MainCampus,TRUE,TRUE,
+CAMP-007,HU_MAIN,الحرم الرئيسي للجامعة الهاشمية,Hashemite University Main Campus,INST-005,GOV-003,DIS-017,MainCampus,TRUE,TRUE,
+CAMP-008,AABU_MAIN,الحرم الرئيسي لجامعة آل البيت,Al al-Bayt University Main Campus,INST-006,GOV-006,DIS-030,MainCampus,TRUE,TRUE,
+CAMP-009,BAU_MAIN,الحرم الرئيسي لجامعة البلقاء التطبيقية,Al-Balqa Applied University Main Campus,INST-007,GOV-002,DIS-010,MainCampus,TRUE,TRUE,
+CAMP-010,AHU_MAIN,الحرم الرئيسي لجامعة الحسين بن طلال,Al-Hussein Bin Talal University Main Campus,INST-008,GOV-010,DIS-051,MainCampus,TRUE,TRUE,
+CAMP-011,TTU_MAIN,الحرم الرئيسي لجامعة الطفيلة التقنية,Tafila Technical University Main Campus,INST-009,GOV-011,DIS-048,MainCampus,TRUE,TRUE,
+CAMP-012,GJU_MAIN,الحرم الرئيسي للجامعة الألمانية الأردنية,German Jordanian University Main Campus,INST-010,GOV-001,DIS-006,MainCampus,TRUE,TRUE,موقع الجامعة في منطقة المشقر
+CAMP-013,IRBID_COLLEGE_MAIN,كلية إربد الجامعية,Irbid University College,INST-011,GOV-005,DIS-020,MainCampus,TRUE,TRUE,
+CAMP-014,PRINCESS_ALIA_MAIN,كلية الأميرة عالية الجامعية,Princess Alia University College,INST-012,GOV-001,DIS-001,MainCampus,TRUE,TRUE,الشميساني
+CAMP-015,PRINCESS_RAHMA_MAIN,كلية الأميرة رحمة الجامعية,Princess Rahma University College,INST-013,GOV-002,DIS-010,MainCampus,TRUE,TRUE,علّان ضمن قصبة السلط
+CAMP-016,NURSING_COLLEGE_MAIN,كلية التمريض,Nursing College,INST-014,GOV-002,DIS-010,MainCampus,TRUE,TRUE,
+CAMP-017,HUSON_COLLEGE_MAIN,كلية الحصن الجامعية,Al-Huson University College,INST-015,GOV-005,DIS-025,MainCampus,TRUE,TRUE,ضمن لواء بني عبيد
+CAMP-018,AGRICULTURE_COLLEGE_MAIN,كلية الزراعة التكنولوجية,Faculty of Agricultural Technology,INST-016,GOV-002,DIS-010,MainCampus,TRUE,TRUE,قصبة السلط
+CAMP-019,ZARQA_COLLEGE_MAIN,كلية الزرقاء الجامعية,Zarqa University College,INST-017,GOV-003,DIS-015,MainCampus,TRUE,TRUE,
+CAMP-020,SALT_TECHNICAL_MAIN,كلية السلط التقنية,Salt Technical College,INST-018,GOV-002,DIS-010,MainCampus,TRUE,TRUE,
+CAMP-021,SALT_HUMANITIES_MAIN,كلية السلط للعلوم الإنسانية,Salt College of Humanities,INST-019,GOV-002,DIS-010,MainCampus,TRUE,TRUE,
+CAMP-022,SHOBAK_COLLEGE_MAIN,كلية الشوبك الجامعية,Shoubak University College,INST-020,GOV-010,DIS-053,MainCampus,TRUE,TRUE,
+CAMP-023,AQABA_COLLEGE_MAIN,كلية العقبة الجامعية,Aqaba University College,INST-021,GOV-012,DIS-055,MainCampus,TRUE,TRUE,
+CAMP-024,KARAK_COLLEGE_MAIN,كلية الكرك الجامعية,Karak University College,INST-022,GOV-009,DIS-039,MainCampus,TRUE,TRUE,
+CAMP-025,POLYTECHNIC_MAIN,كلية الهندسة التكنولوجية,Faculty of Engineering Technology,INST-023,GOV-001,DIS-002,MainCampus,TRUE,TRUE,حي الزهراء ضمن لواء ماركا
+CAMP-026,AJLOUN_COLLEGE_MAIN,كلية عجلون الجامعية,Ajloun University College,INST-024,GOV-008,DIS-037,MainCampus,TRUE,TRUE,
+CAMP-027,AMMAN_COLLEGE_MAIN,كلية عمّان الجامعية للعلوم المالية والإدارية,Amman University College for Financial and Administrative Sciences,INST-025,GOV-001,DIS-004,MainCampus,TRUE,TRUE,شفا بدران ضمن لواء الجامعة
+CAMP-028,MAAN_COLLEGE_MAIN,كلية معان الجامعية,Maan University College,INST-026,GOV-010,DIS-051,MainCampus,TRUE,TRUE,
+CAMP-029,JERASH_COLLEGE_MAIN,كلية جرش الجامعية التقنية,Jerash Technical University College,INST-027,GOV-007,DIS-035,MainCampus,TRUE,TRUE,قصبة جرش
+CAMP-030,AABU_TECHNICAL_MAIN,الكلية التقنية المتوسطة - جامعة آل البيت,Al al-Bayt University Intermediate Technical College,INST-028,GOV-006,DIS-030,MainCampus,TRUE,TRUE,داخل حرم جامعة آل البيت
+CAMP-031,TTU_TECHNICAL_MAIN,الكلية التقنية المتوسطة - جامعة الطفيلة التقنية,Tafila Technical University Intermediate Technical College,INST-029,GOV-011,DIS-048,MainCampus,TRUE,TRUE,داخل حرم الجامعة في العيص
+CAMP-032,RJGC_MAIN,كلية المركز الجغرافي الملكي الأردني للعلوم المساحية والجيومكانية,Royal Jordanian Geographic Centre College,INST-030,GOV-001,DIS-004,MainCampus,TRUE,TRUE,الجبيهة شارع أحمد الطراونة بناية 92
+CAMP-033,PRINCE_HUSSEIN_ACADEMY_MAIN,أكاديمية الأمير الحسين بن عبدالله الثاني للحماية المدنية,Prince Hussein Bin Abdullah II Academy of Civil Protection,INST-031,GOV-001,DIS-009,MainCampus,TRUE,TRUE,الذهيبة الغربية ضمن لواء الموقر

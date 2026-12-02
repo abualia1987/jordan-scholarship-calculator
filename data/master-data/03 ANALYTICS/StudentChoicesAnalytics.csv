@@ -1,0 +1,12 @@
+MetricKey,MetricNameAr,Description,Aggregation,PrivacyRule,Enabled
+INSTITUTION_TYPE,نوع المؤسسة التعليمية,توزيع الاستخدام بين الجامعات والكليات,COUNT,AGGREGATED_ONLY,TRUE
+INSTITUTION_SELECTION,المؤسسات التعليمية المختارة,عدد مرات اختيار كل جامعة أو كلية,COUNT,AGGREGATED_ONLY,TRUE
+STUDENT_STATUS,حالة الطالب,توزيع المستخدمين بين مستجد وغير مستجد,COUNT,AGGREGATED_ONLY,TRUE
+SPECIALTY_CATEGORY,فئة التخصص,توزيع الاختيارات بين الطب البشري أو الأسنان والتخصصات الأخرى,COUNT,AGGREGATED_ONLY,TRUE
+GRADE_SYSTEM_TYPE,نظام العلامات,توزيع الاستخدام حسب النظام المئوي أو نظام الأربع نقاط,COUNT,AGGREGATED_ONLY,TRUE
+SIBLINGS_STATUS,وجود إخوة على مقاعد الدراسة,توزيع الإجابات بنعم أو لا,COUNT,AGGREGATED_ONLY,TRUE
+SIBLINGS_COUNT_CATEGORY,فئة عدد الإخوة,توزيع عدد الإخوة ضمن الفئات المعتمدة,COUNT,AGGREGATED_ONLY,TRUE
+NATIONAL_AID_STATUS,الاستفادة من المعونة الوطنية أو الدعم التكميلي,توزيع الإجابات بنعم أو لا,COUNT,AGGREGATED_ONLY,TRUE
+GEOGRAPHIC_POINTS_CATEGORY,فئة النقاط الجغرافية,توزيع النتائج حسب فئات النقاط الجغرافية,COUNT,AGGREGATED_ONLY,TRUE
+HUMANITARIAN_STATUS,اختيار حالة إنسانية,توزيع وجود اختيار من عدمه دون معرفة نوع الحالة,COUNT,AGGREGATED_ONLY,TRUE
+ESTIMATED_POINTS_RANGE,فئة النقاط التقديرية,توزيع النتائج ضمن نطاقات نقاط وليس نتائج فردية,COUNT,AGGREGATED_ONLY,TRUE

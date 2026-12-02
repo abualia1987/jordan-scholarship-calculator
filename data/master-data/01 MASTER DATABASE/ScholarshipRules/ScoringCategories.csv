@@ -1,0 +1,6 @@
+CategoryID,CategoryCode,CategoryNameAr,CategoryNameEn,MaximumPoints,IsAdditional,DisplayOrder,IsActive,Notes
+CAT-001,ACADEMIC,التحصيل الأكاديمي,Academic Achievement,300,FALSE,1,TRUE,تُحسب من معدل الثانوية للطالب المستجد أو المعدل الجامعي للطالب غير المستجد
+CAT-002,SIBLINGS,الإخوة,Siblings,200,FALSE,2,TRUE,100 نقطة لكل أخ وبحد أقصى أخوين
+CAT-003,FINANCIAL_SUPPORT,المعونة الوطنية والدعم التكميلي,National Aid and Complementary Support,400,FALSE,3,TRUE,تُحتسب مرة واحدة فقط عند استفادة الطالب من المعونة الوطنية أو الدعم التكميلي
+CAT-004,GEOGRAPHIC,الموقع الجغرافي,Geographic Location,100,FALSE,4,TRUE,تعتمد على مقارنة لواء مدرسة الثانوية بلواء المؤسسة التعليمية
+CAT-005,HUMANITARIAN,الحالات الإنسانية,Humanitarian Cases,100,TRUE,5,TRUE,100 نقطة إضافية منفصلة عن مجموع النقاط الأساسي وتتطلب اعتماد الحالة

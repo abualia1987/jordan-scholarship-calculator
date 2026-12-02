@@ -1,0 +1,11 @@
+ReportID,ReportKey,ReportNameAr,Description,DefaultPeriod,ExportFormats,Enabled
+RPT-001,GENERAL_TRAFFIC,تقرير الزيارات العام,إحصائيات الزوار والجلسات ومصادر الزيارات,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-002,VISITOR_REPORT,تقرير الزوار,الزوار الجدد والعائدون وإجمالي الزيارات,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-003,TRAFFIC_SOURCES_REPORT,تقرير مصادر الزيارات,مصادر الوصول إلى الموقع والمنصات الاجتماعية,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-004,DEVICE_REPORT,تقرير الأجهزة والمتصفحات,توزيع الاستخدام حسب الأجهزة والمتصفحات,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-005,PAGE_REPORT,تقرير الصفحات,الصفحات الأكثر زيارة وصفحات الدخول والخروج,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-006,CALCULATOR_REPORT,تقرير استخدام الحاسبة,عدد مرات البدء والإكمال والانسحاب,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-007,STUDENT_CHOICES_REPORT,تقرير اختيارات الطلبة,إحصائيات المؤسسات وحالات الطلبة والاختيارات,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-008,POINTS_DISTRIBUTION_REPORT,تقرير فئات النقاط,توزيع النتائج ضمن فئات تقديرية,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-009,ENGAGEMENT_REPORT,تقرير التفاعل,التفاعل مع الأسئلة الشائعة وشروط الأهلية والروابط,30_DAYS,CSV|XLSX|PDF,TRUE
+RPT-010,MONTHLY_SUMMARY,التقرير الشهري الشامل,ملخص شهري لجميع المؤشرات,MONTHLY,CSV|XLSX|PDF,TRUE

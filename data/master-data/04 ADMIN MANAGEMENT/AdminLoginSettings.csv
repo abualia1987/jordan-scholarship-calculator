@@ -1,0 +1,16 @@
+SettingKey,Value,Description
+LoginEnabled,TRUE,تفعيل تسجيل الدخول
+EmailLoginEnabled,TRUE,السماح بتسجيل الدخول بالبريد الإلكتروني
+UsernameLoginEnabled,TRUE,السماح بتسجيل الدخول باسم المستخدم
+PasswordAuthentication,TRUE,استخدام كلمة المرور
+PasswordMinimumLength,12,الحد الأدنى لطول كلمة المرور
+RequireStrongPassword,TRUE,اشتراط كلمة مرور قوية
+RequireMultiFactorAuthentication,TRUE,اشتراط المصادقة متعددة العوامل
+MaxFailedLoginAttempts,5,الحد الأقصى لمحاولات الدخول الفاشلة
+FailedLoginLockoutMinutes,15,مدة قفل الحساب بعد المحاولات الفاشلة
+SessionTimeoutMinutes,30,مدة انتهاء الجلسة
+RememberMeEnabled,FALSE,تعطيل تذكر تسجيل الدخول افتراضيا
+SecureCookieEnabled,TRUE,استخدام ملفات ارتباط آمنة
+HttpOnlyCookieEnabled,TRUE,منع الوصول إلى ملفات الجلسة من JavaScript
+SameSiteCookiePolicy,STRICT,سياسة ملفات الارتباط
+RequireReauthenticationForSensitiveActions,TRUE,إعادة التحقق قبل العمليات الحساسة

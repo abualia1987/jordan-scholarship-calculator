@@ -1,0 +1,9 @@
+{
+  "name": "scholarships-calculator",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "forwardPorts": [3000, 5432],
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteEnv": { "DATABASE_URL": "postgresql://scholar:scholar_dev@db:5432/scholarships?schema=public" }
+}

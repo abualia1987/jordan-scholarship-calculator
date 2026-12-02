@@ -1,0 +1,14 @@
+SettingKey,Value,Description
+AuditLoggingEnabled,TRUE,تفعيل سجل العمليات الإدارية
+LogAdminLogin,TRUE,تسجيل عمليات دخول الإدارة
+LogAdminLogout,TRUE,تسجيل عمليات الخروج
+LogFailedLoginAttempts,TRUE,تسجيل محاولات الدخول الفاشلة
+LogPermissionChanges,TRUE,تسجيل تغييرات الصلاحيات
+LogContentChanges,TRUE,تسجيل تغييرات المحتوى
+LogDatabaseChanges,TRUE,تسجيل التغييرات الإدارية على البيانات
+LogConfigurationChanges,TRUE,تسجيل تغييرات الإعدادات
+LogBackupOperations,TRUE,تسجيل عمليات النسخ الاحتياطي
+LogSecurityEvents,TRUE,تسجيل الأحداث الأمنية
+LogSensitiveValues,FALSE,منع تسجيل كلمات المرور والبيانات الحساسة
+AuditLogModification,RESTRICTED,تقييد تعديل سجلات التدقيق
+AuditLogAccess,AUTHORIZED_ADMINS_ONLY,قصر الوصول على الإداريين المخولين

@@ -1,0 +1,27 @@
+BrandingKey,Value,Description
+CommitteeNameAr,لجنة كلية الهندسة,اسم اللجنة
+CommitteeNameEn,Faculty of Engineering Committee,اسم اللجنة بالإنجليزية
+PrimaryLogoPath,,مسار شعار لجنة كلية الهندسة
+AlternativeLogoPath,,شعار بديل اختياري للجنة
+WatermarkEnabled,TRUE,تفعيل العلامة المائية
+WatermarkTextAr,لجنة كلية الهندسة,نص العلامة المائية
+WatermarkLogoPath,,مسار شعار العلامة المائية
+WatermarkPosition,BOTTOM_RIGHT,موضع العلامة المائية
+WatermarkOpacity,0.18,شفافية العلامة المائية
+WatermarkScale,0.12,حجم الشعار نسبة إلى عرض الصورة
+ShowCommitteeNameInHeader,TRUE,إظهار اسم اللجنة في رأس الموقع
+ShowCommitteeLogoInHeader,TRUE,إظهار شعار اللجنة في رأس الموقع
+ShowCommitteeBrandingInFooter,TRUE,إظهار هوية اللجنة في التذييل
+ShowBrandingOnResultScreen,TRUE,إظهار الهوية على شاشة النتيجة
+ShowBrandingOnDownloadedImage,TRUE,دمج الهوية فعليا في صورة النتيجة
+ShowApplicationYearOnResult,TRUE,إظهار العام على النتيجة
+ResultImageFooterText,إعداد لجنة كلية الهندسة والتجمع الشبابي تشارك,عبارة تعريفية على صورة النتيجة
+WebsiteURL,,يضاف بعد نشر الموقع
+BrandAssetsDirectory,08 BRAND ASSETS,مجلد أصول الهوية البصرية
+LogoLayout,HORIZONTAL,عرض الشعارات بجانب بعضها
+LogoAlignment,CENTER,محاذاة الشعارات
+LogoGap,20px,المسافة بين الشعارات
+LogoMaxHeight,65px,الحد الأقصى لارتفاع الشعارات
+ShowPartnerLogosOnHeader,TRUE,إظهار شعارات الجهات المتعاونة في رأس الموقع
+ShowPartnerLogosOnFooter,TRUE,إظهار شعارات الجهات المتعاونة في التذييل
+ShowPartnerLogosOnResult,TRUE,إظهار شعارات الجهات المتعاونة في النتيجة

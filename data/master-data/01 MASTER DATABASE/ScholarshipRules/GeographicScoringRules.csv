@@ -1,0 +1,5 @@
+RuleID,RuleCode,RuleNameAr,RuleNameEn,ComparisonLevel,Points,MaximumPoints,ReferenceEntity,ComparisonEntity,IsActive,Notes
+GEO-001,SAME_DISTRICT,نفس اللواء,Same District,District,25,100,TawjihiSchoolDistrict,InstitutionCampusDistrict,TRUE,إذا كان لواء مدرسة الثانوية هو نفسه لواء المؤسسة التعليمية
+GEO-002,SAME_GOVERNORATE,لواء آخر في نفس المحافظة,Different District Same Governorate,Governorate,50,100,TawjihiSchoolDistrict,InstitutionCampusDistrict,TRUE,إذا كان اللواء مختلفاً ولكن المحافظة نفسها
+GEO-003,SAME_REGION,محافظة أخرى في نفس الإقليم,Different Governorate Same Region,Region,75,100,TawjihiSchoolDistrict,InstitutionCampusDistrict,TRUE,إذا كانت المحافظة مختلفة ولكن الإقليم نفسه
+GEO-004,DIFFERENT_REGION,إقليم آخر,Different Region,Region,100,100,TawjihiSchoolDistrict,InstitutionCampusDistrict,TRUE,إذا كان إقليم مدرسة الثانوية مختلفاً عن إقليم المؤسسة التعليمية

@@ -1,0 +1,9 @@
+TaskID,TaskKey,TaskNameAr,Schedule,Enabled,Description
+TSK-001,DAILY_DATABASE_BACKUP,نسخ قاعدة البيانات احتياطيا,DAILY_03:00,TRUE,تنفيذ النسخ الاحتياطي اليومي
+TSK-002,ANALYTICS_AGGREGATION,تجميع بيانات التحليلات,DAILY_04:00,TRUE,تجميع الإحصائيات اليومية
+TSK-003,EXPIRED_DATA_CLEANUP,تنظيف البيانات المنتهية,DAILY_04:30,TRUE,حذف البيانات بعد انتهاء مدة الاحتفاظ
+TSK-004,CACHE_REFRESH,تحديث التخزين المؤقت,HOURLY,TRUE,تحديث البيانات المخزنة مؤقتا عند الحاجة
+TSK-005,SYSTEM_HEALTH_CHECK,فحص سلامة النظام,EVERY_5_MINUTES,TRUE,فحص توفر النظام
+TSK-006,ERROR_LOG_ROTATION,تنظيم سجلات الأخطاء,DAILY_05:00,TRUE,أرشفة السجلات القديمة
+TSK-007,MONTHLY_ANALYTICS_REPORT,التقرير الإحصائي الشهري,MONTHLY_01_06:00,TRUE,إعداد التقرير الشهري
+TSK-008,BACKUP_VERIFICATION,التحقق من النسخ الاحتياطية,WEEKLY,TRUE,التحقق من سلامة النسخ

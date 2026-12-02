@@ -1,0 +1,15 @@
+SettingKey,Value,Description
+AdminAuthenticationEnabled,TRUE,تفعيل تسجيل دخول لوحة الإدارة
+StudentAuthenticationRequired,FALSE,لا يحتاج الطالب إلى إنشاء حساب
+AdminLoginMethod,EMAIL_AND_PASSWORD,تسجيل دخول الإدارة بالبريد وكلمة المرور
+AdminMultiFactorAuthentication,REQUIRED,فرض المصادقة متعددة العوامل على الإدارة
+EmailVerificationRequired,FALSE,التحقق من البريد الإلكتروني لحسابات الإدارة
+LoginAttemptLimit,5,الحد الأقصى لمحاولات تسجيل الدخول الفاشلة
+LoginLockoutMinutes,15,مدة إيقاف المحاولات بعد تجاوز الحد
+PasswordStorageMethod,ARGON2ID,تخزين كلمات المرور باستخدام تجزئة آمنة
+PasswordPlainTextStorage,FALSE,منع تخزين كلمات المرور بصيغتها الأصلية
+RememberMeEnabled,FALSE,تعطيل تذكر تسجيل الدخول افتراضيا
+AdminAccountRecovery,MANUAL_CLI,استعادة حساب الإدارة يدوياً عبر أمر CLI آمن (docs/ADMIN_RECOVERY.md) في المرحلة الأولى
+AdminMultiFactorMethod,TOTP,المصادقة الثنائية عبر تطبيق TOTP
+AdminBootstrapMethod,CLI_ONE_TIME,إنشاء أول مدير عبر أمر CLI لمرة واحدة ويُعطَّل بعد وجود مدير نظام
+EmailRequiredForOperation,FALSE,لا يشترط البريد الإلكتروني لتشغيل النظام في المرحلة الأولى

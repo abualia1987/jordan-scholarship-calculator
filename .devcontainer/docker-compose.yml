@@ -1,0 +1,15 @@
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/typescript-node:22
+    volumes: ["..:/workspaces/jordan-scholarship-calculator:cached"]
+    command: sleep infinity
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: scholar
+      POSTGRES_PASSWORD: scholar_dev
+      POSTGRES_DB: scholarships
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+volumes:
+  pgdata:

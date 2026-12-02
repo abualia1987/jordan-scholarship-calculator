@@ -1,0 +1,11 @@
+NotificationID,NotificationKey,NotificationNameAr,Trigger,RecipientRole,Channel,Enabled
+NTF-001,NEW_ADMIN_USER,إنشاء مستخدم جديد,عند إنشاء حساب إداري,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-002,LOGIN_FAILURE,محاولة دخول فاشلة متكررة,عند تكرار محاولات الدخول الفاشلة,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-003,CONTENT_PENDING,تعديل بانتظار المراجعة,عند إرسال محتوى للمراجعة,ADMIN,ADMIN_PANEL,TRUE
+NTF-004,CHANGE_APPROVED,اعتماد تعديل,عند اعتماد تعديل,EDITOR,ADMIN_PANEL,TRUE
+NTF-005,CHANGE_REJECTED,رفض تعديل,عند رفض تعديل,EDITOR,ADMIN_PANEL,TRUE
+NTF-006,BACKUP_COMPLETED,اكتمال النسخ الاحتياطي,عند نجاح النسخ الاحتياطي,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-007,BACKUP_FAILED,فشل النسخ الاحتياطي,عند فشل النسخ الاحتياطي,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-008,SYSTEM_ERROR,خطأ في النظام,عند حدوث خطأ حرج,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-009,SECURITY_ALERT,تنبيه أمني,عند اكتشاف نشاط أمني مشبوه,SUPER_ADMIN,ADMIN_PANEL,TRUE
+NTF-010,SCORING_CHANGE,تعديل قواعد النقاط,عند إرسال تعديل على قواعد النقاط,SUPER_ADMIN,ADMIN_PANEL,TRUE

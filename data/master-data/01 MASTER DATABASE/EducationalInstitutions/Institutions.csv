@@ -1,0 +1,32 @@
+InstitutionID,InstitutionCode,InstitutionNameAr,InstitutionNameEn,InstitutionType,ParentInstitutionID,IsActive,Notes
+INST-001,UJ,الجامعة الأردنية,The University of Jordan,University,,TRUE,جامعة حكومية
+INST-002,YU,جامعة اليرموك,Yarmouk University,University,,TRUE,جامعة حكومية
+INST-003,MU,جامعة مؤتة,Muta University,University,,TRUE,جامعة حكومية
+INST-004,JUST,جامعة العلوم والتكنولوجيا الأردنية,Jordan University of Science and Technology,University,,TRUE,جامعة حكومية
+INST-005,HU,الجامعة الهاشمية,The Hashemite University,University,,TRUE,جامعة حكومية
+INST-006,AABU,جامعة آل البيت,Al al-Bayt University,University,,TRUE,جامعة حكومية
+INST-007,BAU,جامعة البلقاء التطبيقية,Al-Balqa Applied University,University,,TRUE,الجامعة الأم للكليات التابعة لها
+INST-008,AHU,جامعة الحسين بن طلال,Al-Hussein Bin Talal University,University,,TRUE,جامعة حكومية
+INST-009,TTU,جامعة الطفيلة التقنية,Tafila Technical University,University,,TRUE,جامعة حكومية
+INST-010,GJU,الجامعة الألمانية الأردنية,German Jordanian University,University,,TRUE,جامعة حكومية
+INST-011,IRBID_COLLEGE,كلية إربد الجامعية,Irbid University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-012,PRINCESS_ALIA,كلية الأميرة عالية الجامعية,Princess Alia University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-013,PRINCESS_RAHMA,كلية الأميرة رحمة الجامعية,Princess Rahma University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-014,NURSING_COLLEGE,كلية التمريض,Nursing College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-015,HUSON_COLLEGE,كلية الحصن الجامعية,Al-Huson University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-016,AGRICULTURE_COLLEGE,كلية الزراعة التكنولوجية,Faculty of Agricultural Technology,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-017,ZARQA_COLLEGE,كلية الزرقاء الجامعية,Zarqa University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-018,SALT_TECHNICAL,كلية السلط التقنية,Salt Technical College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-019,SALT_HUMANITIES,كلية السلط للعلوم الإنسانية,Salt College of Humanities,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-020,SHOBAK_COLLEGE,كلية الشوبك الجامعية,Shoubak University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-021,AQABA_COLLEGE,كلية العقبة الجامعية,Aqaba University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-022,KARAK_COLLEGE,كلية الكرك الجامعية,Karak University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-023,POLYTECHNIC,كلية الهندسة التكنولوجية,Faculty of Engineering Technology,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-024,AJLOUN_COLLEGE,كلية عجلون الجامعية,Ajloun University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-025,AMMAN_COLLEGE,كلية عمّان الجامعية للعلوم المالية والإدارية,Amman University College for Financial and Administrative Sciences,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-026,MAAN_COLLEGE,كلية معان الجامعية,Maan University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-027,JERASH_COLLEGE,كلية جرش الجامعية التقنية,Jerash Technical University College,College,INST-007,TRUE,تابعة لجامعة البلقاء التطبيقية
+INST-028,AABU_TECHNICAL,الكلية التقنية المتوسطة - جامعة آل البيت,Al al-Bayt University Intermediate Technical College,TechnicalCollege,INST-006,TRUE,كلية تقنية متوسطة تابعة لجامعة آل البيت
+INST-029,TTU_TECHNICAL,الكلية التقنية المتوسطة - جامعة الطفيلة التقنية,Tafila Technical University Intermediate Technical College,TechnicalCollege,INST-009,TRUE,كلية تقنية متوسطة تابعة لجامعة الطفيلة التقنية
+INST-030,RJGC,كلية المركز الجغرافي الملكي الأردني للعلوم المساحية والجيومكانية,Royal Jordanian Geographic Centre College,College,,TRUE,مؤسسة تعليمية مستقلة ضمن القائمة المعتمدة
+INST-031,PRINCE_HUSSEIN_ACADEMY,أكاديمية الأمير الحسين بن عبدالله الثاني للحماية المدنية,Prince Hussein Bin Abdullah II Academy of Civil Protection,Academy,,TRUE,أكاديمية ضمن القائمة المعتمدة

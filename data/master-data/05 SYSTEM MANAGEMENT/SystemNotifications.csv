@@ -1,0 +1,11 @@
+NotificationID,NotificationKey,NotificationNameAr,Trigger,Severity,Channel,Enabled
+SYS-001,SYSTEM_DOWN,توقف الموقع,عند توقف الموقع,CRITICAL,ADMIN_PANEL,TRUE
+SYS-002,SYSTEM_RECOVERED,عودة الموقع للعمل,عند استعادة الخدمة,INFO,ADMIN_PANEL,TRUE
+SYS-003,DATABASE_FAILURE,تعطل قاعدة البيانات,عند فشل الاتصال بقاعدة البيانات,CRITICAL,ADMIN_PANEL,TRUE
+SYS-004,HIGH_SERVER_LOAD,ارتفاع حمل الخادم,عند تجاوز حد الاستخدام,WARNING,ADMIN_PANEL,TRUE
+SYS-005,BACKUP_FAILED,فشل النسخ الاحتياطي,عند فشل النسخ,CRITICAL,ADMIN_PANEL,TRUE
+SYS-006,STORAGE_WARNING,اقتراب امتلاء التخزين,عند تجاوز حد الاستخدام,WARNING,ADMIN_PANEL,TRUE
+SYS-007,SSL_EXPIRY,اقتراب انتهاء شهادة SSL,عند اقتراب انتهاء الشهادة,WARNING,ADMIN_PANEL,TRUE
+SYS-008,DEPLOYMENT_COMPLETED,اكتمال النشر,عند نجاح عملية النشر,INFO,ADMIN_PANEL,TRUE
+SYS-009,DEPLOYMENT_FAILED,فشل النشر,عند فشل عملية النشر,CRITICAL,ADMIN_PANEL,TRUE
+SYS-010,CRITICAL_ERROR,خطأ حرج,عند تسجيل خطأ حرج,CRITICAL,ADMIN_PANEL,TRUE

@@ -1,0 +1,12 @@
+SettingKey,Value,Description
+DeploymentEnvironment,PRODUCTION,بيئة النشر
+DeploymentStrategy,CI_CD,آلية النشر
+AutomaticDeploymentEnabled,FALSE,عدم النشر التلقائي دون اعتماد
+RequireDeploymentApproval,TRUE,اشتراط الموافقة على النشر
+PreDeploymentBackup,TRUE,نسخ احتياطي قبل النشر
+RunDatabaseMigrations,TRUE,تنفيذ تغييرات قاعدة البيانات عند الحاجة
+PostDeploymentHealthCheck,TRUE,فحص سلامة الموقع بعد النشر
+RollbackEnabled,TRUE,إمكانية الرجوع إلى الإصدار السابق
+DeploymentLogsEnabled,TRUE,تسجيل عمليات النشر
+HTTPSRequired,TRUE,اشتراط الاتصال المشفر
+CustomDomainEnabled,TRUE,دعم ربط نطاق خاص

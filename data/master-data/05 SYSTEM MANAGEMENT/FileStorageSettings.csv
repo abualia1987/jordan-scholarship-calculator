@@ -1,0 +1,14 @@
+SettingKey,Value,Description
+StorageEnabled,TRUE,تفعيل تخزين الملفات
+StorageProvider,OBJECT_STORAGE,مزود التخزين المقترح
+StorageConfigurationSource,ENVIRONMENT_VARIABLE,مصدر بيانات الاتصال
+PublicAssetsEnabled,TRUE,إتاحة ملفات الموقع العامة
+PrivateFilesEnabled,TRUE,دعم الملفات الخاصة
+LogoStoragePath,08 BRAND ASSETS/Logos,مسار شعارات اللجنة
+PartnerLogoStoragePath,08 BRAND ASSETS/Partners,مسار شعارات الجهات المتعاونة
+ImageOptimizationEnabled,TRUE,تحسين أحجام الصور
+ImageWebPConversion,TRUE,تحويل الصور المناسبة إلى WebP
+FileTypeValidation,TRUE,التحقق من نوع الملفات
+MalwareScanning,TRUE,فحص الملفات المرفوعة
+MaximumFileSizeMB,10,الحد الأقصى لحجم الملف
+BackupUploadedFiles,TRUE,نسخ الملفات احتياطيا

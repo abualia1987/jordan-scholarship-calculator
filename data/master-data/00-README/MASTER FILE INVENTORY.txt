@@ -1,0 +1,209 @@
+# MASTER FILE INVENTORY
+## Jordan Scholarships Points Calculator
+### Academic Year 2026–2027
+
+---
+
+# 00 – README
+
+| File Name | Description |
+|---|---|
+| PROJECT OVERVIEW.txt | تعريف المشروع وأهدافه ونطاق عمله |
+| DATABASE STRUCTURE.txt | شرح هيكل قاعدة البيانات والعلاقات بين الملفات |
+| MASTER FILE INVENTORY.txt | قائمة الملفات الرئيسية ووظيفة كل ملف |
+
+---
+
+# 01 – MASTER DATABASE
+
+## A. GeographicData
+
+| File Name | Description |
+|---|---|
+| Regions.csv | بيانات الأقاليم |
+| Governorates.csv | بيانات المحافظات |
+| Districts.csv | بيانات الألوية |
+| GeographicExceptions.csv | الحالات والاستثناءات الجغرافية |
+| GeographicRelationships.csv | العلاقات الجغرافية بين الأقاليم والمحافظات والألوية |
+
+Total Files: 5
+
+---
+
+## B. EducationalInstitutions
+
+| File Name | Description |
+|---|---|
+| Institutions.csv | الجامعات والكليات والأكاديميات المعتمدة |
+| Campuses.csv | مواقع المؤسسات التعليمية وفروعها |
+| GradingSystems.csv | أنظمة المعدلات المعتمدة |
+| InstitutionGradingSystems.csv | ربط المؤسسات والفروع بأنظمة المعدلات |
+
+Total Files: 4
+
+---
+
+## C. ScholarshipRules
+
+| File Name | Description |
+|---|---|
+| EligibilityConditions.csv | شروط أهلية الطالب للعرض التوضيحي فقط |
+| ScoringCategories.csv | فئات النقاط والحد الأعلى لكل فئة |
+| AcademicScoringRules.csv | معادلات حساب نقاط التحصيل الأكاديمي |
+| SiblingScoringRules.csv | قواعد حساب نقاط الإخوة |
+| FinancialSupportRules.csv | قواعد حساب نقاط المعونة الوطنية والدعم التكميلي |
+| GeographicScoringRules.csv | قواعد حساب النقاط الجغرافية |
+| HumanitarianCases.csv | الحالات الإنسانية والنقاط الإضافية |
+
+Total Files: 7
+
+---
+
+# 02 – WEBSITE CONFIGURATION
+
+يحتوي على إعدادات الموقع وواجهته ومحتواه.
+
+التصنيفات الوظيفية:
+
+- Site Settings
+- Branding Settings
+- Theme Settings
+- Content Settings
+- Navigation Settings
+- Social Links
+- FAQ
+- Announcements
+- Legal Notices
+
+---
+
+# 03 – ANALYTICS
+
+يحتوي على بيانات وإحصائيات استخدام الموقع.
+
+التصنيفات الوظيفية:
+
+- Visitor Statistics
+- Page Views
+- Calculator Usage
+- Completion Statistics
+- Abandonment Statistics
+- Device Statistics
+- Traffic Sources
+- Daily Reports
+- Weekly Reports
+- Monthly Reports
+
+---
+
+# 04 – ADMIN MANAGEMENT
+
+يحتوي على إعدادات لوحة الإدارة.
+
+التصنيفات الوظيفية:
+
+- Admin Users
+- Admin Roles
+- Admin Permissions
+- Admin Activity Log
+- Data Management
+- Content Management
+
+---
+
+# 05 – SYSTEM MANAGEMENT
+
+يحتوي على إعدادات إدارة النظام.
+
+التصنيفات الوظيفية:
+
+- System Settings
+- Backup Settings
+- Backup History
+- Restore History
+- Import Export Settings
+- Error Logs
+
+---
+
+# 06 – SECURITY & PRIVACY
+
+يحتوي على إعدادات الأمان والخصوصية.
+
+التصنيفات الوظيفية:
+
+- Security Settings
+- Privacy Settings
+- Access Logs
+- Data Retention Policies
+
+---
+
+# SOURCES
+
+المصادر الرسمية والوثائق والمراجع المستخدمة في بناء قاعدة البيانات.
+
+# RESEARCH
+
+الأبحاث والملاحظات والتحليلات المتعلقة بالمشروع.
+
+# IMPORTEXPORT
+
+ملفات استيراد وتصدير البيانات.
+
+# ARCHIVE
+
+النسخ القديمة والملفات المؤرشفة.
+
+---
+
+# MASTER DATABASE SUMMARY
+
+| Folder | Number of Files |
+|---|---:|
+| 00-README | 3 |
+| GeographicData | 5 |
+| EducationalInstitutions | 4 |
+| ScholarshipRules | 7 |
+| Total | 19 |
+
+---
+
+# PROJECT SCOPE
+
+المشروع عبارة عن حاسبة تقديرية لنقاط الطلبة المتقدمين للقروض والمنح الداخلية في الأردن للعام الجامعي 2026–2027.
+
+## Basic Scoring Categories
+
+| Category | Maximum Points |
+|---|---:|
+| Academic Achievement | 300 |
+| Siblings | 200 |
+| Financial Support | 400 |
+| Geographic Location | 100 |
+| Total Basic Points | 1000 |
+
+## Additional Points
+
+Humanitarian Cases: 100 Additional Points
+
+Maximum Theoretical Total: 1100 Points.
+
+---
+
+# IMPORTANT PROJECT RULES
+
+1. الموقع مخصص لحساب النقاط فقط.
+2. شروط الأهلية تُعرض أسفل الحاسبة ضمن عنوان قابل للفتح والإغلاق.
+3. شروط الأهلية لا تُطبق آلياً.
+4. لا يتم منع الطالب من استخدام الحاسبة بسبب شروط الأهلية.
+5. لا يتم حساب الحصص أو أعداد المقاعد.
+6. لا يتم توزيع المنح أو القروض.
+7. لا يتم ترتيب المتقدمين.
+8. لا يتم التنبؤ بنتائج القبول أو الترشيح.
+9. جميع النتائج تقديرية وغير رسمية.
+10. يجب أن تكون جميع الحسابات مبنية على القواعد المعتمدة في قاعدة البيانات.
+
+---
+
+END OF MASTER FILE INVENTORY

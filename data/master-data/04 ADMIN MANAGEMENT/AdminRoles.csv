@@ -1,0 +1,8 @@
+RoleID,RoleKey,RoleNameAr,RoleDescription,AccessLevel,IsSystemRole,IsActive
+ROLE-001,SUPER_ADMIN,مدير النظام,صلاحية كاملة على جميع وظائف الموقع والإدارة,100,TRUE,TRUE
+ROLE-002,ADMIN,مدير الموقع,إدارة الموقع والمحتوى والإعدادات,80,TRUE,TRUE
+ROLE-003,CONTENT_MANAGER,مدير المحتوى,إدارة النصوص والصور والصفحات والروابط,60,FALSE,TRUE
+ROLE-004,DATA_MANAGER,مدير البيانات,إدارة البيانات والمؤسسات والقواعد المعتمدة,60,FALSE,TRUE
+ROLE-005,ANALYTICS_MANAGER,مسؤول التحليلات,عرض التحليلات والتقارير وتصديرها,40,FALSE,TRUE
+ROLE-006,EDITOR,محرر,إعداد التعديلات وإرسالها للمراجعة,30,FALSE,TRUE
+ROLE-007,VIEWER,مشاهد,الاطلاع على المعلومات المسموح بها دون تعديل,10,FALSE,TRUE

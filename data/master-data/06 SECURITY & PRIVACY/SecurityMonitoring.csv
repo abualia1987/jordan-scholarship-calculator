@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+SecurityMonitoringEnabled,TRUE,تفعيل المراقبة الأمنية
+FailedLoginMonitoring,TRUE,مراقبة محاولات الدخول الفاشلة
+SuspiciousActivityDetection,TRUE,اكتشاف الأنشطة المشبوهة
+UnusualAdminActivity,TRUE,مراقبة النشاط الإداري غير المعتاد
+UnauthorizedAccessMonitoring,TRUE,مراقبة محاولات الوصول غير المصرح بها
+DatabaseAccessMonitoring,TRUE,مراقبة الوصول إلى قاعدة البيانات
+FileUploadMonitoring,TRUE,مراقبة عمليات رفع الملفات
+SecurityAlertEnabled,TRUE,تفعيل التنبيهات الأمنية
+CriticalEventNotification,TRUE,إشعار المسؤول عند وقوع حدث أمني خطير
+SecurityDashboardEnabled,TRUE,عرض حالة الأمان في لوحة الإدارة

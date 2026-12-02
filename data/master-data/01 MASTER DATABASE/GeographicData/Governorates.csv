@@ -1,0 +1,13 @@
+GovernorateID,GovernorateCode,GovernorateNameAr,GovernorateNameEn,RegionID,IsActive,Notes
+GOV-001,AMMAN,العاصمة,Amman,REG-001,TRUE,
+GOV-002,BALQA,البلقاء,Balqa,REG-001,TRUE,
+GOV-003,ZARQA,الزرقاء,Zarqa,REG-001,TRUE,
+GOV-004,MADABA,مادبا,Madaba,REG-001,TRUE,
+GOV-005,IRBID,إربد,Irbid,REG-002,TRUE,
+GOV-006,MAFRAQ,المفرق,Mafraq,REG-002,TRUE,
+GOV-007,JERASH,جرش,Jerash,REG-002,TRUE,
+GOV-008,AJLOUN,عجلون,Ajloun,REG-002,TRUE,
+GOV-009,KARAK,الكرك,Karak,REG-003,TRUE,
+GOV-010,MAAN,معان,Maan,REG-003,TRUE,
+GOV-011,TAFILAH,الطفيلة,Tafilah,REG-003,TRUE,
+GOV-012,AQABA,العقبة,Aqaba,REG-003,TRUE

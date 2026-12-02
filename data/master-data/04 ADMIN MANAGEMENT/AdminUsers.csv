@@ -1,0 +1,12 @@
+FieldKey,FieldNameAr,DataType,Required,Editable,Description
+UserID,معرف المستخدم,UUID,TRUE,FALSE,معرف فريد لكل مستخدم
+FullName,الاسم الكامل,STRING,TRUE,TRUE,اسم عضو الفريق
+Email,البريد الإلكتروني,EMAIL,TRUE,TRUE,بريد المستخدم
+Username,اسم المستخدم,STRING,TRUE,TRUE,اسم الدخول
+PasswordHash,تجزئة كلمة المرور,SECURE_HASH,TRUE,FALSE,تخزين تجزئة كلمة المرور فقط
+AccountStatus,حالة الحساب,ENUM,TRUE,TRUE,نشط أو موقوف أو معلق
+RoleID,معرف الدور,STRING,TRUE,TRUE,الدور الإداري للمستخدم
+LastLoginAt,آخر تسجيل دخول,DATETIME,FALSE,FALSE,آخر دخول ناجح
+CreatedAt,تاريخ إنشاء الحساب,DATETIME,TRUE,FALSE,تاريخ إنشاء الحساب
+CreatedBy,أنشئ بواسطة,UUID,FALSE,FALSE,معرف منشئ الحساب
+UpdatedAt,آخر تحديث,DATETIME,FALSE,FALSE,تاريخ آخر تعديل

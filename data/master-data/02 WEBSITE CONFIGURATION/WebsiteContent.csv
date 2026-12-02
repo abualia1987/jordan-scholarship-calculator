@@ -1,0 +1,12 @@
+ContentKey,ContentType,TitleAr,BodyAr,TitleEn,BodyEn,IsActive,DisplayOrder
+HOME_TITLE,Heading,حاسبة نقاط المنح والقروض الداخلية,,,Internal Scholarships and Loans Points Calculator,,TRUE,1
+HOME_SUBTITLE,Text,احسب نقاطك التقديرية للعام 2026-2027,أداة تساعدك على احتساب نقاطك التقديرية وفق قواعد الاحتساب المعتمدة والمدخلة في النظام.,Estimate Your Points for 2026-2027,An estimation tool to calculate your expected points.,TRUE,2
+ORGANIZATION_CREDITS,Text,إعداد لجنة كلية الهندسة والتجمع الشبابي تشارك,,,Prepared by the Faculty of Engineering Committee and Tasharak Youth Gathering,,TRUE,3
+ABOUT,Section,عن الحاسبة,تهدف الحاسبة إلى مساعدة الطلبة على تقدير نقاطهم للمنح والقروض الداخلية.,About the Calculator,An initiative to help students estimate their scholarship and loan points.,TRUE,4
+DISCLAIMER,Notice,تنويه مهم,هذا الموقع مبادرة من لجنة كلية الهندسة والتجمع الشبابي تشارك ولا يتبع وزارة التعليم العالي والبحث العلمي أو مديرية البعثات. النتائج تقديرية ولا تضمن الترشيح أو الحصول على منحة أو قرض.,Important Notice,This website is an initiative of the Faculty of Engineering Committee and Tasharak Youth Gathering and is not affiliated with the Ministry of Higher Education or the Scholarships Directorate. Results are estimates and do not guarantee nomination.,TRUE,5
+RESULT_TITLE,Heading,نتيجتك التقديرية,,,Your Estimated Result,,TRUE,6
+RESULT_EXPLANATION,Text,تفاصيل حساب النقاط,يمكنك مراجعة تفاصيل النقاط المحتسبة لكل بند.,Score Breakdown,Review the calculated points for each category.,TRUE,7
+ELIGIBILITY_TITLE,AccordionTitle,شروط أهلية الطالب للتقديم للقروض والمنح,,,Student Eligibility Requirements,,TRUE,8
+FAQ_TITLE,Heading,الأسئلة الشائعة,,,Frequently Asked Questions,,TRUE,9
+CONTACT_TITLE,Heading,تواصل معنا,,,Contact Us,,TRUE,10
+FOOTER_COPYRIGHT,Footer,لجنة كلية الهندسة والتجمع الشبابي تشارك,جميع الحقوق محفوظة.,Faculty of Engineering Committee and Tasharak Youth Gathering,All rights reserved.,TRUE,11

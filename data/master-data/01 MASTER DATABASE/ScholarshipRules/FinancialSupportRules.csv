@@ -1,0 +1,3 @@
+RuleID,RuleCode,RuleNameAr,RuleNameEn,SupportType,Points,MaximumCategoryPoints,CategoryGroup,Condition,IsActive,Notes
+FIN-001,NATIONAL_AID,المعونة الوطنية,National Aid,NationalAid,400,400,FINANCIAL_SUPPORT,StudentIsBeneficiary,TRUE,تُحتسب 400 نقطة عند استفادة الطالب من المعونة الوطنية
+FIN-002,COMPLEMENTARY_SUPPORT,الدعم التكميلي,Complementary Support,ComplementarySupport,400,400,FINANCIAL_SUPPORT,StudentIsBeneficiary,TRUE,تُحتسب 400 نقطة عند استفادة الطالب من الدعم التكميلي

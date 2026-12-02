@@ -1,0 +1,2 @@
+AssignmentID,UserID,RoleID,AssignedBy,AssignedAt,IsActive,Notes
+ASSIGN-001,,, , ,TRUE,يتم إنشاء التعيينات من لوحة الإدارة

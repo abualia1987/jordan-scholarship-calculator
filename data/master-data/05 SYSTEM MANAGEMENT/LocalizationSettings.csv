@@ -1,0 +1,14 @@
+SettingKey,Value,Description
+DefaultLocale,ar-JO,اللغة والمنطقة الافتراضيتان
+DefaultLanguage,ar,اللغة العربية
+DefaultDirection,RTL,اتجاه الكتابة
+SecondaryLanguage,en,اللغة الثانوية الاختيارية
+DateFormat,DD/MM/YYYY,تنسيق التاريخ
+TimeFormat,12H,تنسيق الوقت
+Timezone,Asia/Amman,التوقيت المحلي
+CalendarType,GREGORIAN,نوع التقويم
+NumberFormat,ARABIC_STANDARD,تنسيق الأرقام الافتراضي
+DecimalSeparator,.,الفاصل العشري
+ThousandsSeparator,,,فاصل الآلاف
+CurrencyCode,JOD,رمز العملة عند الحاجة
+FirstDayOfWeek,SUNDAY,أول أيام الأسبوع

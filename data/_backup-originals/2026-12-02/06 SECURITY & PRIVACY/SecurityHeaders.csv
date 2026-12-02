@@ -1,0 +1,8 @@
+HeaderName,HeaderValue,Enabled,Description
+Strict-Transport-Security,max-age=31536000; includeSubDomains,TRUE,فرض الاتصال عبر HTTPS
+X-Content-Type-Options,nosniff,TRUE,منع تخمين نوع المحتوى
+X-Frame-Options,DENY,TRUE,منع تضمين الموقع داخل إطارات خارجية
+Referrer-Policy,strict-origin-when-cross-origin,TRUE,تقليل المعلومات المرسلة في الإحالات
+Content-Security-Policy,default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none',TRUE,تقييد مصادر المحتوى
+Permissions-Policy,camera=(); microphone=(); geolocation=(),TRUE,تعطيل الصلاحيات غير المطلوبة
+Cross-Origin-Opener-Policy,same-origin,TRUE,عزل سياق التصفح

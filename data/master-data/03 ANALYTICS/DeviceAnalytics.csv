@@ -1,0 +1,11 @@
+MetricKey,MetricNameAr,Description,Aggregation,Enabled
+MOBILE_VISITORS,زوار الهواتف,عدد الزيارات من الهواتف,COUNT,TRUE
+DESKTOP_VISITORS,زوار الكمبيوتر,عدد الزيارات من أجهزة الكمبيوتر,COUNT,TRUE
+TABLET_VISITORS,زوار الأجهزة اللوحية,عدد الزيارات من الأجهزة اللوحية,COUNT,TRUE
+UNKNOWN_DEVICES,أجهزة غير معروفة,عدد الزيارات من أجهزة غير مصنفة,COUNT,TRUE
+CHROME_USAGE,استخدام Chrome,عدد الزيارات عبر متصفح Chrome,COUNT,TRUE
+SAFARI_USAGE,استخدام Safari,عدد الزيارات عبر متصفح Safari,COUNT,TRUE
+EDGE_USAGE,استخدام Edge,عدد الزيارات عبر متصفح Edge,COUNT,TRUE
+FIREFOX_USAGE,استخدام Firefox,عدد الزيارات عبر متصفح Firefox,COUNT,TRUE
+OTHER_BROWSERS,متصفحات أخرى,عدد الزيارات عبر متصفحات أخرى,COUNT,TRUE
+OPERATING_SYSTEMS,أنظمة التشغيل,توزيع الزيارات حسب نظام التشغيل,COUNT,TRUE

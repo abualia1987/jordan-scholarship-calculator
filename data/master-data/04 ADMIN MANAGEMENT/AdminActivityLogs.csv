@@ -1,0 +1,10 @@
+FieldKey,FieldNameAr,DataType,Description
+LogID,معرف السجل,UUID,معرف فريد للنشاط
+UserID,المستخدم,UUID,معرف المستخدم الإداري
+ActionType,نوع العملية,STRING,نوع النشاط المنفذ
+Module,القسم,STRING,القسم الذي تمت فيه العملية
+TargetID,العنصر المتأثر,STRING,معرف العنصر الذي تم تعديله
+ActionDescription,وصف العملية,TEXT,تفاصيل النشاط
+Timestamp,وقت العملية,DATETIME,تاريخ ووقت تنفيذ النشاط
+Result,نتيجة العملية,ENUM,نجاح أو فشل
+SessionID,معرف الجلسة,STRING,معرف جلسة الإدارة

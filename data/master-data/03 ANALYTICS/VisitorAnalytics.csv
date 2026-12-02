@@ -1,0 +1,9 @@
+MetricKey,MetricNameAr,Description,Aggregation,Enabled
+TOTAL_VISITORS,إجمالي الزوار,عدد الزوار خلال الفترة المحددة,COUNT_DISTINCT,TRUE
+NEW_VISITORS,الزوار الجدد,عدد الزوار الذين لم تتم زيارتهم سابقا وفق معرف إحصائي مجهول,COUNT,TRUE
+RETURNING_VISITORS,الزوار العائدون,عدد الزوار الذين سبق لهم زيارة الموقع,COUNT,TRUE
+VISITOR_GROWTH,نمو الزوار,نسبة التغير مقارنة بالفترة السابقة,PERCENTAGE,TRUE
+DAILY_VISITORS,الزوار اليوميون,عدد الزوار لكل يوم,DAILY_COUNT,TRUE
+WEEKLY_VISITORS,الزوار الأسبوعيون,عدد الزوار لكل أسبوع,WEEKLY_COUNT,TRUE
+MONTHLY_VISITORS,الزوار الشهريون,عدد الزوار لكل شهر,MONTHLY_COUNT,TRUE
+VISITOR_TREND,اتجاه الزيارات,مقارنة أعداد الزوار عبر الزمن,TIME_SERIES,TRUE

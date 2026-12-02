@@ -1,0 +1,17 @@
+SettingKey,Value,Description
+AdminPanelEnabled,TRUE,تفعيل لوحة الإدارة
+AdminPanelName,لوحة إدارة الموقع,اسم لوحة الإدارة
+AdminPanelLanguage,ar,اللغة الافتراضية
+AdminPanelDirection,RTL,اتجاه الواجهة
+AdminPanelTheme,LIGHT,المظهر الافتراضي
+AdminPanelURL,/admin,مسار لوحة الإدارة
+AdminPanelVisibility,HIDDEN_FROM_PUBLIC,عدم إظهار رابط الإدارة للزوار
+AllowMultipleAdmins,TRUE,السماح بوجود عدة مديرين
+RequireAuthentication,TRUE,اشتراط تسجيل الدخول
+RequireRolePermissions,TRUE,تفعيل نظام الأدوار والصلاحيات
+RequireApprovalForPublishing,TRUE,اشتراط الموافقة على النشر
+EnableActivityLogging,TRUE,تسجيل أنشطة الإدارة
+EnableChangeHistory,TRUE,تسجيل تاريخ التعديلات
+EnableAdminNotifications,TRUE,تفعيل إشعارات الإدارة
+EnableBackupManagement,TRUE,تفعيل إدارة النسخ الاحتياطية
+DefaultSessionTimeoutMinutes,30,مدة انتهاء جلسة الإدارة بالدقائق

@@ -1,0 +1,12 @@
+SettingKey,Value,Description
+PrivacyProtectionEnabled,TRUE,تفعيل إعدادات الخصوصية
+AnonymousAnalytics,TRUE,استخدام التحليلات بصورة لا تكشف هوية الطالب
+PersonalizedTracking,FALSE,تعطيل التتبع الشخصي
+ThirdPartyTracking,FALSE,منع أدوات التتبع الخارجية غير الضرورية
+AdvertisingCookies,FALSE,تعطيل ملفات ارتباط الإعلانات
+EssentialCookiesOnly,TRUE,استخدام ملفات الارتباط الضرورية فقط افتراضيا
+IPAnonymization,TRUE,إخفاء أو تقليل دقة عناوين IP في التحليلات
+AnalyticsDataAggregation,TRUE,عرض البيانات الإحصائية بصورة مجمعة
+SmallGroupSuppression,TRUE,إخفاء الفئات الإحصائية الصغيرة التي قد تكشف الأفراد
+PrivacyByDesign,TRUE,اعتماد الخصوصية في تصميم النظام
+StudentDataSharing,FALSE,عدم مشاركة بيانات الطلبة الشخصية

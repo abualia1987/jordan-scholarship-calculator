@@ -1,0 +1,17 @@
+MenuID,MenuKey,MenuNameAr,Route,Icon,ParentMenuID,RequiredPermission,DisplayOrder,IsActive
+MENU-001,DASHBOARD,الرئيسية,/admin,dashboard,,VIEW_DASHBOARD,1,TRUE
+MENU-002,USERS,المستخدمون,/admin/users,users,,MANAGE_USERS,2,TRUE
+MENU-003,ROLES,الأدوار والصلاحيات,/admin/roles,shield,,MANAGE_ROLES,3,TRUE
+MENU-004,CONTENT,إدارة المحتوى,/admin/content,file-text,,VIEW_CONTENT,4,TRUE
+MENU-005,BRANDING,الهوية البصرية,/admin/branding,palette,,MANAGE_BRANDING,5,TRUE
+MENU-006,LINKS,الروابط الاجتماعية,/admin/links,link,,MANAGE_SOCIAL_LINKS,6,TRUE
+MENU-007,INSTITUTIONS,المؤسسات التعليمية,/admin/institutions,building,,MANAGE_INSTITUTIONS,7,TRUE
+MENU-008,GEOGRAPHIC,البيانات الجغرافية,/admin/geography,map,,MANAGE_GEOGRAPHIC_DATA,8,TRUE
+MENU-009,SCORING,قواعد النقاط,/admin/scoring,calculator,,MANAGE_SCORING_RULES,9,TRUE
+MENU-010,ANALYTICS,التحليلات,/admin/analytics,chart,,VIEW_ANALYTICS,10,TRUE
+MENU-011,APPROVALS,المراجعة والاعتماد,/admin/approvals,check-circle,,APPROVE_CHANGES,11,TRUE
+MENU-012,ACTIVITY_LOGS,سجل الأنشطة,/admin/logs,activity,,VIEW_ACTIVITY_LOGS,12,TRUE
+MENU-013,HISTORY,سجل التعديلات,/admin/history,history,,VIEW_CHANGE_HISTORY,13,TRUE
+MENU-014,BACKUPS,النسخ الاحتياطية,/admin/backups,database,,MANAGE_BACKUPS,14,TRUE
+MENU-015,SYSTEM,إعدادات النظام,/admin/system,settings,,MANAGE_SYSTEM_SETTINGS,15,TRUE
+MENU-016,SECURITY,الأمان والخصوصية,/admin/security,lock,,MANAGE_SECURITY,16,TRUE

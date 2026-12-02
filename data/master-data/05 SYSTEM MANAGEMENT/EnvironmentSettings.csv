@@ -1,0 +1,4 @@
+EnvironmentID,EnvironmentKey,EnvironmentName,EnvironmentType,DebugMode,PublicAccess,Enabled,Description
+ENV-001,DEVELOPMENT,بيئة التطوير,DEVELOPMENT,TRUE,FALSE,TRUE,بيئة المطورين
+ENV-002,STAGING,بيئة الاختبار,STAGING,FALSE,FALSE,TRUE,بيئة اختبار الموقع قبل النشر
+ENV-003,PRODUCTION,بيئة الإنتاج,PRODUCTION,FALSE,TRUE,TRUE,النسخة الرسمية المتاحة للطلبة

@@ -1,0 +1,12 @@
+SettingKey,Value,Description
+EmailServiceEnabled,FALSE,تفعيل خدمة البريد عند الحاجة
+EmailProvider,ENVIRONMENT_VARIABLE,مزود البريد الإلكتروني
+EmailHost,ENVIRONMENT_VARIABLE,خادم البريد
+EmailPort,ENVIRONMENT_VARIABLE,منفذ البريد
+EmailUsername,ENVIRONMENT_VARIABLE,اسم مستخدم البريد
+EmailPassword,ENVIRONMENT_VARIABLE,كلمة مرور البريد
+EmailFromName,حاسبة نقاط المنح والقروض,اسم المرسل
+EmailFromAddress,ENVIRONMENT_VARIABLE,عنوان البريد المرسل
+EmailEncryption,STARTTLS,تشفير الاتصال
+AdminNotificationsEnabled,TRUE,السماح بإشعارات الإدارة عبر البريد عند ضبط الخدمة
+UserEmailsEnabled,FALSE,تعطيل الرسائل الموجهة للطلبة افتراضيا

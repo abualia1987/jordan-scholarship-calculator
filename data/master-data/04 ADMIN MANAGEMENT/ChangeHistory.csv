@@ -1,0 +1,12 @@
+FieldKey,FieldNameAr,DataType,Description
+ChangeID,معرف التعديل,UUID,معرف فريد لكل تعديل
+EntityType,نوع العنصر,STRING,نوع المحتوى أو الإعداد المعدل
+EntityID,معرف العنصر,STRING,معرف العنصر المعدل
+VersionNumber,رقم الإصدار,INTEGER,رقم إصدار التعديل
+PreviousValue,القيمة السابقة,JSON,القيمة قبل التعديل
+NewValue,القيمة الجديدة,JSON,القيمة بعد التعديل
+ChangedBy,تم التعديل بواسطة,UUID,المستخدم الذي نفذ التعديل
+ChangedAt,وقت التعديل,DATETIME,تاريخ ووقت التعديل
+ApprovalStatus,حالة الاعتماد,ENUM,قيد المراجعة أو معتمد أو مرفوض
+ApprovedBy,اعتمد بواسطة,UUID,المستخدم الذي اعتمد التعديل
+ApprovedAt,وقت الاعتماد,DATETIME,تاريخ الاعتماد

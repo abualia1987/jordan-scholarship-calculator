@@ -1,0 +1,9 @@
+NotificationID,NotificationKey,NotificationType,MessageAr,Trigger,IsActive,DisplayStyle
+NTF-001,WELCOME,INFO,أهلا بك في حاسبة المنح والقروض الداخلية للعام 2026-2027,PAGE_LOAD,TRUE,BANNER
+NTF-002,REQUIRED_FIELD,ERROR,يرجى تعبئة الحقول المطلوبة,REQUIRED_FIELD_EMPTY,TRUE,INLINE
+NTF-003,INVALID_AVERAGE,ERROR,يرجى إدخال معدل صحيح ضمن المجال المحدد لنظامك الدراسي,AVERAGE_OUT_OF_RANGE,TRUE,INLINE
+NTF-004,CALCULATION_SUCCESS,SUCCESS,تم احتساب نقاطك التقديرية بنجاح,CALCULATION_COMPLETED,TRUE,TOAST
+NTF-005,CALCULATION_ERROR,ERROR,تعذر احتساب النقاط حاليا. يرجى مراجعة البيانات والمحاولة مجددا,CALCULATION_FAILED,TRUE,TOAST
+NTF-006,DISCLAIMER,WARNING,هذه نتيجة تقديرية وليست نتيجة رسمية ولا تضمن الترشيح أو الحصول على منحة أو قرض,BEFORE_RESULT,TRUE,NOTICE
+NTF-007,HUMANITARIAN_NOTICE,WARNING,إضافة النقاط الإنسانية في الحاسبة تقديرية ولا تعني اعتماد الحالة أو الموافقة عليها رسميا,HUMANITARIAN_SELECTED,TRUE,NOTICE
+NTF-008,MAINTENANCE,WARNING,الموقع متوقف مؤقتا لأعمال الصيانة. يرجى المحاولة لاحقا,MAINTENANCE_MODE,TRUE,FULL_PAGE

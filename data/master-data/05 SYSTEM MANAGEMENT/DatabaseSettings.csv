@@ -1,0 +1,15 @@
+SettingKey,Value,Description
+DatabaseEnabled,TRUE,تفعيل قاعدة البيانات
+DatabaseType,POSTGRESQL,نوع قاعدة البيانات المقترح
+DatabaseConnectionSource,ENVIRONMENT_VARIABLE,مصدر بيانات الاتصال
+DatabaseHost,ENV_VARIABLE,عنوان الخادم من متغيرات البيئة
+DatabasePort,ENV_VARIABLE,منفذ الاتصال من متغيرات البيئة
+DatabaseName,ENV_VARIABLE,اسم قاعدة البيانات من متغيرات البيئة
+DatabaseUsername,ENV_VARIABLE,اسم المستخدم من متغيرات البيئة
+DatabasePassword,ENV_VARIABLE,كلمة المرور من متغيرات البيئة
+DatabaseSSL,TRUE,تفعيل الاتصال المشفر
+DatabaseConnectionPooling,TRUE,استخدام تجميع الاتصالات
+DatabaseMigrationEnabled,TRUE,إدارة تغييرات بنية قاعدة البيانات
+DatabaseBackupEnabled,TRUE,تفعيل النسخ الاحتياطي
+DatabaseQueryLogging,FALSE,عدم تسجيل الاستعلامات التي قد تحتوي بيانات حساسة
+DatabaseAutoReconnect,TRUE,إعادة الاتصال عند انقطاع الاتصال

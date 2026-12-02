@@ -1,0 +1,13 @@
+SettingKey,Value,Description
+DataProtectionEnabled,TRUE,تفعيل سياسة حماية البيانات
+SensitiveDataCollection,MINIMUM,جمع الحد الأدنى الضروري من البيانات
+NationalNumberCollection,FALSE,عدم طلب الرقم الوطني
+StudentNameCollection,FALSE,عدم طلب اسم الطالب
+StudentPhoneCollection,FALSE,عدم طلب رقم الهاتف
+IndividualAcademicRecordStorage,FALSE,عدم تخزين السجلات الأكاديمية الفردية
+IndividualResultStorage,FALSE,عدم تخزين نتائج الطلبة المرتبطة بهويتهم
+DataEncryptionAtRest,TRUE,تشفير البيانات الحساسة المخزنة
+DataEncryptionInTransit,TRUE,تشفير البيانات أثناء النقل
+DatabaseAccessRestricted,TRUE,تقييد الوصول إلى قاعدة البيانات
+SensitiveDataInLogs,FALSE,منع تسجيل البيانات الحساسة في سجلات النظام
+DataMinimization,TRUE,تقليل البيانات التي يجمعها النظام

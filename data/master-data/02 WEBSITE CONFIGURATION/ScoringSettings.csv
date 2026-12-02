@@ -1,0 +1,6 @@
+ScoringRuleKey,RuleNameAr,SourceFile,SourceKey,IsEnabled,Notes
+ACADEMIC,النقاط الأكاديمية,01 MASTER DATABASE/ScholarshipRules/AcademicScoringRules.csv,ACADEMIC,TRUE,تقرأ المعادلات من قاعدة البيانات الرئيسية
+SIBLINGS,نقاط الإخوة,01 MASTER DATABASE/ScholarshipRules/ScoringRules.csv,SIBLINGS,TRUE,100 نقطة لكل أخ وبحد أقصى أخوين
+NATIONAL_AID,المعونة الوطنية أو الدعم التكميلي,01 MASTER DATABASE/ScholarshipRules/ScoringRules.csv,NATIONAL_AID,TRUE,400 نقطة عند الاستفادة
+GEOGRAPHIC,النقاط الجغرافية,01 MASTER DATABASE/ScholarshipRules/GeographicScoringRules.csv,GEOGRAPHIC,TRUE,المقارنة بين لواء الثانوية وموقع المؤسسة
+HUMANITARIAN,الحالات الإنسانية,01 MASTER DATABASE/ScholarshipRules/ScoringRules.csv,HUMANITARIAN,TRUE,100 نقطة إضافية منفصلة عن المجموع الأساسي

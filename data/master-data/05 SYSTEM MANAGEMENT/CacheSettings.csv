@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+CacheEnabled,TRUE,تفعيل التخزين المؤقت
+CacheProvider,REDIS,مزود التخزين المؤقت المقترح
+CacheTTLSeconds,3600,مدة التخزين الافتراضية
+StaticAssetsCache,86400,مدة تخزين الملفات الثابتة بالثواني
+PublicPagesCache,300,مدة تخزين الصفحات العامة
+CalculatorRulesCache,300,مدة تخزين قواعد الحاسبة
+InstitutionDataCache,600,مدة تخزين بيانات المؤسسات
+AdminPagesCache,FALSE,عدم تخزين صفحات الإدارة مؤقتا بشكل مشترك
+UserSessionCache,FALSE,عدم تخزين بيانات الجلسات الحساسة في كاش عام
+CacheInvalidationOnUpdate,TRUE,إبطال التخزين المؤقت عند تعديل البيانات

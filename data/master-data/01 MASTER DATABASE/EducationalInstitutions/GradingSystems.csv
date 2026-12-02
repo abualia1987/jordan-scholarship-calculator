@@ -1,0 +1,7 @@
+GradingSystemID,SystemCode,SystemNameAr,SystemNameEn,ScaleType,MinimumValue,MaximumValue,PassingValue,IsActive,Notes
+GS-001,GPA_4,نظام المعدل من 4,4.00 GPA System,GPA,0,4,2,TRUE,نظام المعدل من أربع نقاط
+GS-002,GPA_4_2,نظام المعدل من 4.2,4.20 GPA System,GPA,0,4.2,2.1,TRUE,يحوّل إلى نظام 4 وفق المعادلة المعدل مقسوماً على 4.2 مضروباً في 4
+GS-003,PERCENTAGE_100,نظام المعدل المئوي من 100,Percentage System,Percentage,0,100,60,TRUE,نظام العلامات المئويGradingSystemID,SystemCode,SystemNameAr,SystemNameEn,ScaleType,MinimumValue,MaximumValue,PassingValue,IsActive,Notes
+GS-001,GPA_4,نظام المعدل من 4,4.00 GPA System,GPA,0,4,2,TRUE,نظام المعدل من أربع نقاط
+GS-002,GPA_4_2,نظام المعدل من 4.2,4.20 GPA System,GPA,0,4.2,2.1,TRUE,يحوّل إلى نظام 4 وفق المعادلة المعدل مقسوماً على 4.2 مضروباً في 4
+GS-003,PERCENTAGE_100,نظام المعدل المئوي من 100,Percentage System,Percentage,0,100,60,TRUE,نظام العلامات المئوي

@@ -1,0 +1,11 @@
+SettingKey,Value,Description
+AccessControlEnabled,TRUE,تفعيل نظام التحكم بالوصول
+RoleBasedAccessControl,TRUE,تحديد الصلاحيات حسب دور المستخدم
+LeastPrivilegePolicy,TRUE,منح أقل صلاحيات لازمة لكل مستخدم
+AdminPanelPublicAccess,FALSE,منع الوصول العام إلى لوحة الإدارة
+UnauthorizedAccessRedirect,LOGIN,توجيه غير المصرح لهم إلى تسجيل الدخول
+PermissionCheckOnEveryRequest,TRUE,التحقق من الصلاحيات مع كل طلب محمي
+ServerSidePermissionValidation,TRUE,التحقق من الصلاحيات على الخادم
+SensitiveActionConfirmation,TRUE,طلب تأكيد العمليات الحساسة
+AdminRoleSeparation,TRUE,فصل الأدوار والصلاحيات الإدارية
+DefaultUserPermission,NONE,عدم منح صلاحيات افتراضية

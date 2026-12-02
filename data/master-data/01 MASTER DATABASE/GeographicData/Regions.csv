@@ -1,0 +1,4 @@
+RegionID,RegionCode,RegionNameAr,RegionNameEn,IsActive,Notes
+REG-001,CENTRAL,الوسط,Central,TRUE,الإقليم الأوسط
+REG-002,NORTH,الشمال,North,TRUE,الإقليم الشمالي
+REG-003,SOUTH,الجنوب,South,TRUE,الإقليم الجنوبي

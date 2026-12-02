@@ -1,0 +1,7 @@
+LinkID,LinkKey,LinkNameAr,TargetType,Target,OpenInNewTab,IsActive,DisplayOrder
+NAV-001,HOME,الرئيسية,Internal,/,FALSE,TRUE,1
+NAV-002,CALCULATOR,الحاسبة,Section,#calculator,FALSE,TRUE,2
+NAV-003,ABOUT,عن الحاسبة,Section,#about,FALSE,TRUE,3
+NAV-004,ELIGIBILITY,شروط الأهلية,Section,#eligibility,FALSE,TRUE,4
+NAV-005,FAQ,الأسئلة الشائعة,Section,#faq,FALSE,TRUE,5
+NAV-006,CONTACT,تواصل معنا,Section,#contact,FALSE,TRUE,6

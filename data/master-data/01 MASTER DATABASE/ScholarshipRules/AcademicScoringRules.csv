@@ -1,0 +1,5 @@
+RuleID,RuleCode,RuleNameAr,RuleNameEn,StudentStatus,InstitutionType,AverageType,GradingSystemCode,MinimumAverage,MaximumAverage,MinimumPoints,MaximumPoints,Formula,IsActive,Notes
+ACD-001,UNIVERSITY_TAWJIHI,معدل الثانوية لطلبة الجامعات المستجدين,University Freshman Tawjihi Average,Freshman,University,Tawjihi,Percentage,65,100,48,300,"48 + 7.2 * (Average - 65)",TRUE,يستخدم للطالب المستجد في الجامعة
+ACD-002,COLLEGE_TAWJIHI,معدل الثانوية لطلبة الكليات المستجدين,College Freshman Tawjihi Average,Freshman,College,Tawjihi,Percentage,50,100,48,300,"48 + 5.04 * (Average - 50)",TRUE,يستخدم للطالب المستجد في الكلية
+ACD-003,UNIVERSITY_COLLEGE_PERCENTAGE,المعدل الجامعي المئوي,University and College Percentage Average,NonFreshman,UniversityAndCollege,UniversityAverage,Percentage,60,100,48,300,"48 + 6.3 * (Average - 60)",TRUE,يستخدم للمعدل السنوي أو التراكمي وفق حالة الطالب
+ACD-004,UNIVERSITY_COLLEGE_GPA4,المعدل الجامعي بنظام الأربع نقاط,University and College GPA Average,NonFreshman,UniversityAndCollege,UniversityAverage,GPA_4,2,4,48,300,"48 + 126 * (Average - 2)",TRUE,يستخدم بعد تحويل نظام 4.2 إلى نظام 4 عند الحاجة

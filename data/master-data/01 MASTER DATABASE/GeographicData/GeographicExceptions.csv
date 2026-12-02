@@ -1,0 +1,3 @@
+ExceptionID,ExceptionCode,ExceptionNameAr,ExceptionNameEn,ExceptionType,RelatedDistrictID,RelatedGovernorateID,RelatedRegionID,IsActive,Notes
+EXC-001,FOREIGN_TAWJIH,شهادة ثانوية غير أردنية,Foreign Tawjihi Certificate,EducationCertificate,DIS-057,,,TRUE,عند اختيار شهادة ثانوية غير أردنية يُعيّن اللواء الاعتباري تلقائياً
+EXC-002,HONORARY_DISTRICT,اللواء الاعتباري,Honorary District,GeographicDistrict,DIS-057,,,TRUE,لا يتبع محافظة أو إقليماً ولا يعامل كلواء جغرافي عادي

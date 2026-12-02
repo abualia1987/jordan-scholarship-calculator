@@ -1,0 +1,8 @@
+IntegrationID,IntegrationKey,IntegrationNameAr,IntegrationType,Enabled,ConfigurationSource,Description
+INT-001,ANALYTICS,نظام التحليلات,INTERNAL,TRUE,INTERNAL_SETTINGS,ربط الموقع بنظام التحليلات
+INT-002,EMAIL,خدمة البريد الإلكتروني,EMAIL_SERVICE,FALSE,ENVIRONMENT_VARIABLE,إرسال رسائل البريد
+INT-003,STORAGE,خدمة تخزين الملفات,FILE_STORAGE,TRUE,ENVIRONMENT_VARIABLE,تخزين الصور والملفات
+INT-004,MONITORING,مراقبة النظام,MONITORING,TRUE,ENVIRONMENT_VARIABLE,مراقبة الأداء والأخطاء
+INT-005,MAPS,خدمات الخرائط,EXTERNAL_API,FALSE,ENVIRONMENT_VARIABLE,تكامل اختياري مع خدمات الخرائط
+INT-006,GOOGLE_ANALYTICS,Google Analytics,ANALYTICS,FALSE,ENVIRONMENT_VARIABLE,تكامل اختياري للتحليلات
+INT-007,SEARCH_CONSOLE,Google Search Console,SEARCH,FALSE,EXTERNAL_SERVICE,متابعة ظهور الموقع في نتائج البحث

@@ -1,0 +1,20 @@
+SettingKey,Value,Description
+PrimaryColor,#960112,اللون الأساسي
+SecondaryColor,#FFA800,اللون الثانوي
+DarkColor,#5E000B,اللون الداكن
+AccentColor,#B31224,لون التمييز
+BackgroundColor,#FFF9EF,خلفية الموقع
+SurfaceColor,#FBF2E3,خلفية البطاقات
+HighlightColor,#F6A361,لون الإبراز
+PrimaryTextColor,#5E000B,لون النص الأساسي
+SecondaryTextColor,#838383,لون النص الثانوي
+ArabicFont,IBM Plex Sans Arabic,الخط العربي (بديل مرخص OFL لخط Bukra غير المتاح؛ قابل للتغيير من الإعدادات)
+EnglishFont,Arial,الخط الإنجليزي
+BaseFontSize,16px,حجم الخط الأساسي
+BorderRadius,12px,استدارة البطاقات
+ButtonRadius,10px,استدارة الأزرار
+EnableDarkMode,FALSE,الوضع الداكن
+EnableAnimations,TRUE,الحركات البصرية
+EnableResponsiveLayout,TRUE,التوافق مع جميع الشاشات
+ArabicFontFallback,"Tahoma, system-ui, sans-serif",خطوط احتياطية عند تعذر تحميل الخط العربي
+ArabicFontSource,SELF_HOSTED_FONTSOURCE,الخط يُستضاف ذاتياً عبر حزمة @fontsource دون خدمات خارجية

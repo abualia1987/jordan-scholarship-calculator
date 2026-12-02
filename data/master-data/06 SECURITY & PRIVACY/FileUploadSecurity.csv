@@ -1,0 +1,13 @@
+SettingKey,Value,Description
+FileUploadSecurityEnabled,TRUE,تفعيل حماية الملفات المرفوعة
+PublicFileUploads,FALSE,منع رفع الملفات من واجهة الطلبة العامة
+AdminFileUploads,TRUE,السماح برفع الملفات للإدارة المخولة
+AllowedFileExtensions,PNG|JPG|JPEG|WEBP|SVG|PDF,الصيغ المسموح بها حسب نوع الاستخدام
+MaximumFileSizeMB,10,الحد الأقصى لحجم الملف
+FileContentValidation,TRUE,التحقق من نوع الملف الفعلي وليس امتداده فقط
+MalwareScanning,TRUE,فحص الملفات بحثا عن البرمجيات الضارة عند توفر خدمة مناسبة
+SVGSanitization,TRUE,تنقية ملفات SVG من المحتوى الضار
+FileNameSanitization,TRUE,تنقية أسماء الملفات
+RandomStorageFileNames,TRUE,استخدام أسماء تخزين عشوائية
+ExecutableFilesAllowed,FALSE,منع الملفات التنفيذية
+PublicUploadDirectory,FALSE,منع تخزين الملفات المرفوعة في مجلد عام مباشر
